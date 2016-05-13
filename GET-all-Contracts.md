@@ -55,7 +55,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'contracts/0
 *Default Request*
 
 
-`curl -GET http://resourceprojects.org/api/contracts/50/0`
+`curl -GET http://end-point-uri/contracts/50/0`
 
 Response
 
