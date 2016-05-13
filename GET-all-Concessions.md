@@ -127,7 +127,9 @@ HTTP Status Code 200
                source_type: "source id 3",
                source_type_id: "56e8736944442a3824141429",
                source_archive_url: "google.com",
-               source_notes: "notes notes notes notes notes notes notes notes notes notes notes notes notes notes",
+               source_notes: "notes notes notes notes notes 
+                              notes notes notes notes notes 
+                              notes notes notes notes",
                staged: true,
                possible_duplicate: false,
                create_date: "2016-05-12T07:39:08.723Z",
