@@ -29,7 +29,7 @@ It gives the data of contract like contract title, concessions, country and so o
     },
   commodities: Array,
   commodity: Array,
-  concessions:[
+  concessions: [
     {
       _id: Integer,
       concession_name: String,
