@@ -17,24 +17,23 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'sources/0/0
 ```
 {
    count: Integer,
-   data: 
-     {
-         {
-             _id: String,
-             source_name: String,
-             source_type_id: String,
-             source_url: String,
-             source_archive_url: String,
-             source_notes: String,
-             staged: Boolean (true or false),
-             possible_duplicate: Boolean (true or false),
-             create_date: Date,
-             create_author: Array,
-             retrieve_date: Date,
-             source_date: Date,
-             projects: Integer
-         }
+   data: [
+      {
+          _id: String,
+          source_name: String,
+          source_type_id: String,
+          source_url: String,
+          source_archive_url: String,
+          source_notes: String,
+          staged: Boolean (true or false),
+          possible_duplicate: Boolean (true or false),
+          create_date: Date,
+          create_author: Array,
+          retrieve_date: Date,
+          source_date: Date,
+          projects: Integer
      }
+   ]
 }
 ```
 
@@ -53,7 +52,7 @@ HTTP Status Code 200
 {
    count: 74,
    data: 
-     {
+     [
          {
              _id: "571654330ef3fc0100672a6e",
              source_name: "2015 Total mandatory disclosure",
@@ -70,6 +69,6 @@ HTTP Status Code 200
              projects: 0
          },
          ...
-     }
+     ]
 }
 ```
