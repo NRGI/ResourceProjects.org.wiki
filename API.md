@@ -12,5 +12,16 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Companies | GET all Companies]] `companies/{limit}/{skip}`
 
-[[GET all Companies Group| GET all Company Group]] `companyGroups/{limit}/{skip}`
+[[GET all Company Groups| GET all Company Groups]] `companyGroups/{limit}/{skip}`
+
+[[GET all Commodities | GET all Commodities]] `commodities/{limit}/{skip}`
+
+[[GET all Countries | GET all Countries]] `countries/{limit}/{skip}`
+
+[[GET all Sources | GET all Sources]] `sources/{limit}/{skip}`
+
+[[GET all Source Types| GET all Source Types]] `sourcetypes/{limit}/{skip}`
+
+[[GET all Sites | GET all Sites]] `sites/{limit}/{skip}`
+
 
