@@ -4,4 +4,4 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Contracts | GET all Contracts]] `contracts/{limit}/{skip}`
 
-[[GET Contracts By ID | GET Contracts By ID]] `contracts/{id}`
+[[GET Contract By ID | GET Contract By ID]] `contracts/{id}`
