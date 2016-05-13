@@ -1,1 +1,3 @@
-GET all Contracts
+**Resource URI**
+
+`/api/contracts/{limit}/{skip}`
