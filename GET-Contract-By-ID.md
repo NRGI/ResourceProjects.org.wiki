@@ -14,7 +14,7 @@ It gives the data of contract like contract title, concessions, country and so o
 
 ```
 {
-  _id: Integer,
+  _id: String,
   contract_id: String,
   rc_info: 
     {
@@ -28,44 +28,49 @@ It gives the data of contract like contract title, concessions, country and so o
       contract_type: Array
     },
   commodities: Array,
-  commodity: Array,
+  commodity: 
+    {
+      commodity_name: String,
+      _id: String,
+      commodity_id: String
+    },
   concessions: [
     {
-      _id: Integer,
+      _id: String,
       concession_name: String,
       concession_country:
         {
           iso2: String,
           name: String,
-          _id: Integer,
+          _id: String,
           country_aliases: Array
         },
       concession_type: 
         {
           source: Integer,
           string: String,
-          _id: Integer,
+          _id: String,
           timestamp: Date
         },
       concession_commodities: [
         {
-          source: Integer,
+          source: String,
           commodity: 
             {
               commodity_name: String,
               commodity_type: String,
               commodity_id: String,
-              _id: Integer,
+              _id: String,
               commodity_aliases: Array
             },
-          _id: Integer,
+          _id: String,
           timestamp: Date
         }
       ],
       concession_status: [
         {
-          source: Integer,
-          _id: Integer,
+          source: String,
+          _id: String,
           timestamp: Date,
           string: String
         }
@@ -73,7 +78,7 @@ It gives the data of contract like contract title, concessions, country and so o
       concession_polygon: [
         {
           loc: Array,
-          _id: Integer,
+          _id: String,
           timestamp: Date
         }
       ]
@@ -87,6 +92,67 @@ It gives the data of contract like contract title, concessions, country and so o
       timestamp: Date,
       type: String,
       id: String
-  }
-]
+    }
+  ]
+}
+```
+
+**HTTP GET**
+
+*Default Request*
+
+
+`curl -GET http://resourceprojects.org/api/contracts/ocds-591adf-GH1577304824RC`
+
+Response
+
+HTTP Status Code 200
+
+```
+{
+  _id: "56fcd5f0641ff90100865675",
+  contract_id: "ocds-591adf-GH1577304824RC",
+  rc_info: 
+    {
+      contract_name: "Tullow, Sabre, Kosmos, Ghana, 2006",
+      contract_country:
+        {
+          code: "GH",
+          name: "Ghana"
+        },
+      contract_commodity: [ "Hydrocarbons" ],
+      contract_type: [ "Concession Agreement" ]
+    },
+  commodities: [ "Hydrocarbons" ],
+  commodity: 
+    {
+      commodity_name: "Hydrocarbons",
+      _id: "56fcd1e3be65cd01000bd2dc",
+      commodity_id: "hydrocarbons"
+    },
+  concessions: [
+    {
+      _id: "56fcd5f0641ff90100865678",
+      concession_name: "Deepwater Tano Block",
+      concession_country:
+        {
+          iso2: "GH",
+          name: "Ghana",
+          _id: "56fcd1e4be65cd01000bd32e",
+          country_aliases: [ ]
+        },
+      concession_type: 
+        {
+          source: "56747e060e8cc07115200ee5",
+          string: "offshore",
+          _id: "56f8c98288a7024614708ff7",
+          timestamp: "2016-03-28T06:04:49.711Z"
+        },
+      concession_commodities: [ ],
+      concession_status: [ ],
+      concession_polygon: [ ]
+    },
+  ],
+  location: [ ]
+}
 ```
