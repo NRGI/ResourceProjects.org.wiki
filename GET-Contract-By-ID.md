@@ -47,7 +47,7 @@ It gives the data of contract like contract title, concessions, country and so o
         },
       concession_type: 
         {
-          source: Integer,
+          source: String,
           string: String,
           _id: String,
           timestamp: Date
