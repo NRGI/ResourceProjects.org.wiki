@@ -43,7 +43,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'sources/0/0
 *Default Request*
 
 
-`curl -GET http://end-point-uri/contracts/ocds-591adf-GH1577304824RC`
+`curl -GET http://end-point-uri/sources/50/0`
 
 Response
 
