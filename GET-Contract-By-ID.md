@@ -102,7 +102,7 @@ It gives the data of contract like contract title, concessions, country and so o
 *Default Request*
 
 
-`curl -GET http://resourceprojects.org/api/contracts/ocds-591adf-GH1577304824RC`
+`curl -GET http://end-point-uri/contracts/ocds-591adf-GH1577304824RC`
 
 Response
 
