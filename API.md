@@ -22,6 +22,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Source Types| GET all Source Types]] `sourcetypes/{limit}/{skip}/{display}`
 
-[[GET all Sites | GET all Sites]] `sites/{limit}/{skip}`
+[[GET all Sites | GET all Sites]] `sites/{limit}/{skip}/{field}`
 
 
