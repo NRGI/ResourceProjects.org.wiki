@@ -107,7 +107,7 @@ Getting list of the concessions limited by 2 parameters "limit" and "skip". To g
 *Default Request*
 
 
-`curl -GET http://resourceprojects.org/api/concessions/50/0`
+`curl -GET http://end-point-uri/concessions/50/0`
 
 Response
 
