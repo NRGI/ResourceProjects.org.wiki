@@ -1,5 +1,5 @@
 Getting list of the source types limited by 3 parameters "limit", "skip" and "display".
-To get the whole list, please set limit=0 and skip=0 display=false (Resource URI: 'sourcetypes/0/0/false')
+To get the whole list, please set limit=0, skip=0 and display=false (Resource URI: 'sourcetypes/0/0/false')
 
 **Resource URI**
 
