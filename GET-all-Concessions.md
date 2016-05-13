@@ -204,10 +204,10 @@ HTTP Status Code 200
             "56a7d75bd9caddb614ab02b4"
          ], 
          transfers_query: [
-         "56a2b8236e585b7316655794",
-         "56a930f41b5482a31231ef43",
-         "56a930f41b5482a31231ef42",
-         "56eb117c0007bf5b2a3e4b76"
+            "56a2b8236e585b7316655794",
+            "56a930f41b5482a31231ef43",
+            "56a930f41b5482a31231ef42",
+            "56eb117c0007bf5b2a3e4b76"
          ]
          source_type: 
              {
