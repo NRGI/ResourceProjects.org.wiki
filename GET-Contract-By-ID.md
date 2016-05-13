@@ -1,0 +1,1 @@
+It gives the data of contract like contract title, concessions, country and so on.
