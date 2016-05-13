@@ -19,7 +19,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'contracts/0
    count: Integer,
    data: [  
       {  
-         _id: Integer,
+         _id: String,
          contract_id: String,
          rc_info: [
             {
@@ -38,7 +38,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'contracts/0
             {
                commodity_name: String,
                commodity_type: String,
-               _id: Integer,
+               _id: String,
                commodity_id: String
             }
          ],   
