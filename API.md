@@ -2,5 +2,5 @@
 
 API Endpoint: http://resourceprojects.org/api/
 
-[[GET Contracts | GET Contracts]] `contracts/{limit}/{skip}`
+[[GET all Contracts | GET all Contracts]] `contracts/{limit}/{skip}`
 
