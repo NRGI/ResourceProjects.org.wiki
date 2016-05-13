@@ -1,0 +1,1 @@
+Getting list of the concessions limited by 2 parameters "limit" and "skip". To get the whole list, please set limit=0 and skip=0 (Resource URI: '/concessions/0/0')
