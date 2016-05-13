@@ -1,5 +1,5 @@
 # Overview
 
 
-[[Get All Contracts | contracts]] `/api/contracts/{limit}/{skip}`
+[[GET All Contracts | GET All Contracts]] `/api/contracts/{limit}/{skip}`
 
