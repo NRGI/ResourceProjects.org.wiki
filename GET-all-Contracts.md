@@ -1,3 +1,3 @@
-**Resource URI**
+**URI**
 
 `/api/contracts/{limit}/{skip}`
