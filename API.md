@@ -20,7 +20,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Source Types| GET all Source Types]] `sourcetypes/{limit}/{skip}/{display}`
 
-[[GET all Sites | GET all Sites]] `sites/{limit}/{skip}/{field}`
+[[GET all Sites or Fields | GET all Sites or Fields]] `sites/{limit}/{skip}/{field}`
 
 [[GET Contract By ID | GET Contract By ID]] `contracts/{id}`
 
@@ -38,4 +38,4 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Source Type By ID | GET Source Type By ID]] `sourcetypes/{id}`
 
-[[GET Site or Field By ID | GET Site By ID]] `sites/{id}`
+[[GET Site or Field By ID | GET Site or Field By ID]] `sites/{id}`
