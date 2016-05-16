@@ -34,10 +34,10 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Site or Field By ID | GET Site or Field By ID]] `sites/{id}`
 
+[[GET Commodity By ID | GET Commodity By ID]] `commodities/{id}`
+
 
 [[GET Company Group By ID | GET Company Group By ID]] `companyGroups/{id}`
-
-[[GET Commodity By ID | GET Commodity By ID]] `commodities/{id}`
 
 [[GET Country By ID | GET Country By ID]] `countries/{id}`
 
