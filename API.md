@@ -4,8 +4,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Contracts | GET all Contracts]] `contracts/{limit}/{skip}`
 
-[[GET Contract By ID | GET Contract By ID]] `contracts/{id}`
-
 [[GET all Concessions | GET all Concessions]] `concessions/{limit}/{skip}`
 
 [[GET all Projects | GET all Projects]] `projects/{limit}/{skip}`
@@ -24,4 +22,20 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Sites | GET all Sites]] `sites/{limit}/{skip}/{field}`
 
+[[GET Contract By ID | GET Contract By ID]] `contracts/{id}`
 
+[[GET Concession By ID | GET Concession By ID]] `concessions/{id}`
+
+[[GET Project By ID | GET Project By ID]] `projects/{id}`
+
+[[GET Company By ID | GET Company By ID]] `companies/{id}`
+
+[[GET Company Group By ID | GET Company Group By ID]] `companyGroups/{id}`
+
+[[GET Commodity By ID | GET Commodity By ID]] `commodities/{id}`
+
+[[GET Country By ID | GET Country By ID]] `countries/{id}`
+
+[[GET Source Type By ID | GET Source Type By ID]] `sourcetypes/{id}`
+
+[[GET Site By ID | GET Site By ID]] `sites/{id}`
