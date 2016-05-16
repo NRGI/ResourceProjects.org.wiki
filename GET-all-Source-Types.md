@@ -12,3 +12,47 @@ To get the whole list, please set limit=0, skip=0 and display=false (Resource UR
 |limit|It limit the search. Default is 50. Eg. sourcetypes/50/0/true|
 |skip|Offset of next page result. Default is 0. Eg. sourcetypes/50/0/true|
 |display||
+
+**Response Attribute**
+
+```
+{
+    count: Integer,
+    data: [
+        {
+            _id: String,
+            source_type_authority: String,
+            source_type_display: Boolean (true or false),
+            source_type_id: String,
+            source_type_name: String
+         }
+    ] 
+}
+```
+
+**HTTP GET**
+
+*Default Request*
+
+
+`curl -GET http://end-point-uri/sourcetypes/50/0/true`
+
+Response
+
+HTTP Status Code 200
+
+
+```
+{
+    count: 17,
+    data: [
+        {
+            _id: "56e873691d1d2a3824141431",
+            source_type_authority: "non-authoritative",
+            source_type_display: true,
+            source_type_id: "companydb",
+            source_type_name: "Company database"
+         }
+    ] 
+}
+```
