@@ -52,7 +52,8 @@ HTTP Status Code 200
             source_type_display: true,
             source_type_id: "companydb",
             source_type_name: "Company database"
-         }
+         },
+         ...
     ] 
 }
 ```
