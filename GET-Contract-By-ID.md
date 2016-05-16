@@ -2,7 +2,7 @@ It gives the data of contract like contract title, concessions, country and so o
 
 **Resource URI**
 
-`/contract/{id}`
+`/contracts/{id}`
 
 **Resource Properties**
 
