@@ -156,7 +156,8 @@ HTTP Status Code 200
              company_groups: [
                  {
                      _id: "56a14d8ee47b92f110ce9a58",
-                     company_group_name: "Exxon"                 }
+                     company_group_name: "Exxon"
+                 }
              ],
              company_commodity: [
                  {
