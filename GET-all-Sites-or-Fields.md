@@ -11,12 +11,6 @@
 |skip|Offset of next page result. Default is 0. Eg. sites/50/0|
 |field||
 
-**Resource Properties**
-
-|Parameter|Description   |
-|---|---|
-|limit|It limit the search. Default is 50. Eg. commodities/50/0|
-|skip|Offset of next page result. Default is 0. Eg. commodities/50/0|
 
 **Response Attribute**
 
