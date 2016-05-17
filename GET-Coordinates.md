@@ -6,8 +6,8 @@
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the company group. |
-|type | |
+|id |A string that uniquely identifies. |
+|type | Collection type( for example, requests for getting coordinates are called at country page. have following type type="country"). Possible variants of the types: country, company, group. |
 
 **Response Attribute**
 
