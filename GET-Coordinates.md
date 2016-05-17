@@ -1,0 +1,54 @@
+**Resource URI**
+
+`/coordinate/{type}/{id}`
+
+**Resource Properties**
+
+|Property|Description   |
+|---|---|
+|id |A string that uniquely identifies the company group. |
+|type | |
+
+**Response Attribute**
+
+```
+{
+    proj_coordinates: [
+        {
+            lat: Number,
+            lng: Number,
+            message: String,
+            timestamp: Date,
+            type: String,
+            id: String
+        }
+    ]
+}    
+```
+
+**HTTP GET**
+
+*Default Request*
+
+
+`curl -GET http://end-point-uri/coordinate/country/57100133bd08c40100abf6de`
+
+Response
+
+HTTP Status Code 200
+
+```
+{
+    proj_coordinates: [
+        {
+            lat: 79.22885591,
+            lng: -44.84381911,
+            message: "Agnes",
+            timestamp: "2016-03-28T06:04:49.711Z",
+            type: "project",
+            id: "ad-agne-11geq3"
+        },
+        ...
+    ]
+}   
+```
