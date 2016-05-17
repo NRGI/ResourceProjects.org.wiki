@@ -7,7 +7,7 @@
 |Property|Description   |
 |---|---|
 |id |A string that uniquely identifies. |
-|type | Collection type( for example, two requests for getting concessions are called at country page. concessions have following type and type="country"). Possible variants of the types: project,site,field,contract, companies,commodity,country. |
+|type | Collection type( for example, request for getting concessions are called at country page. concessions have following type and type="country"). Possible variants of the types: project,site,field,contract, companies,commodity,country. |
 
 **Response Attribute**
 
