@@ -1,4 +1,4 @@
-It gives the data of company group like company group title, companies and commodities.
+It gives the data of company group like companies and commodities.
 
 **Resource URI**
 
