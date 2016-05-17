@@ -11,7 +11,7 @@ To get the whole list, please set limit=0, skip=0 and display=false (Resource UR
 |---|---|
 |limit|It limit the search. Default is 50. Eg. sourcetypes/50/0/true|
 |skip|Offset of next page result. Default is 0. Eg. sourcetypes/50/0/true|
-|display||
+|display| Value "true" returns only those source types that has parameter display == true. value "false" returns all source types(used at admin page)|
 
 **Response Attribute**
 
