@@ -8,7 +8,7 @@ It gives the data of country.
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the company group. |
+|id |A string that uniquely identifies the country. |
 
 **Response Attribute**
 
