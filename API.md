@@ -50,25 +50,25 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Project Map | GET Project Map]] `projects/`
 
-[[GET Site Map | GET Site Map]] `/sites/map/{field}`
+[[GET Site Map | GET Site Map]] `sites/map/{field}`
 
-[[GET Companies Table | GET Companies Table]] `/company_table/{type}/{id}`
+[[GET Companies Table | GET Companies Table]] `company_table/{type}/{id}`
 
-[[GET Projects Table | GET Projects Table]] `/project_table/{type}/{id}`
+[[GET Projects Table | GET Projects Table]] `project_table/{type}/{id}`
 
-[[GET Productions Table | GET Productions Table]] `/prod_table/{type}/{id}`
+[[GET Productions Table | GET Productions Table]] `prod_table/{type}/{id}`
 
-[[GET Payments Table | GET Payments Table]] `/transfer_table/{type}/{id}`
+[[GET Payments Table | GET Payments Table]] `transfer_table/{type}/{id}`
 
-[[GET Sources Table | GET Sources Table]] `/source_table/{type}/{id}`
+[[GET Sources Table | GET Sources Table]] `source_table/{type}/{id}`
 
-[[GET Sites Table | GET Sites Table]] `/site_table/{type}/{id}`
+[[GET Sites Table | GET Sites Table]] `site_table/{type}/{id}`
 
-[[GET Contracts Table | GET Contracts Table]] `/contract_table/{type}/{id}`
+[[GET Contracts Table | GET Contracts Table]] `contract_table/{type}/{id}`
 
-[[GET Concessions Table | GET Concessions Table]] `/concession_table/{type}/{id}`
+[[GET Concessions Table | GET Concessions Table]] `concession_table/{type}/{id}`
 
-[[GET Coordinates | GET Coordinates]] `/coordinate/{type}/{id}`
+[[GET Coordinates | GET Coordinates]] `coordinate/{type}/{id}`
 
 [[DELETE Concession | DELETE Concession]] `concessions/{id}`
 
