@@ -6,7 +6,7 @@
 
 |Property|Description   |
 |---|---|
-|field| |
+|field| Boolean parameter. Value "true" returns fields, value "false" returns sites|
 
 **Response Attribute**
 
