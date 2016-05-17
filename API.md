@@ -104,4 +104,4 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[PUT Source Type | PUT Source Type]] `sourcetypes`
 
-[[PUT Site or Field | PUT Site or Field]] `sites`
+//[[PUT Site or Field | PUT Site or Field]] `sites`
