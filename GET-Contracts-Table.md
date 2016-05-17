@@ -6,8 +6,8 @@
 
 |Property|Description   |
 |---|---|
-|id | |
-|type | |
+|id |A string that uniquely identifies. |
+|type | Collection type( for example, two requests for getting contracts are called at country page. companies have following type  type="country"). Possible variants of the types: project, site, field, concession, commodity, country. |
 
 **Response Attribute**
 
