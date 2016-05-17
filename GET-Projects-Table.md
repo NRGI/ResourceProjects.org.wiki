@@ -117,7 +117,8 @@ HTTP Status Code 200
                 }
             ],        
             companies: 1
-        }
+        },
+        ...
     ]
 }    
 ```
