@@ -35,7 +35,7 @@
 *Default Request*
 
 
-`curl -GET http://end-point-uri/contract_table/country/57100133bd08c40100abf6de`
+`curl -GET http://end-point-uri/contract_table/country/IQ`
 
 Response
 
