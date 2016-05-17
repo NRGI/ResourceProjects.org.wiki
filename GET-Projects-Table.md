@@ -6,7 +6,7 @@
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the company group. |
+|id | |
 |type | |
 
 **Response Attribute**
