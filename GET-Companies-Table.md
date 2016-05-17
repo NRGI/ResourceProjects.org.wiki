@@ -6,7 +6,7 @@
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the company group. |
+|id |A string that uniquely identifies. |
 |type | Collection type( for example, two requests for getting companies are called at country page. companies have following types type="country_of_incorporation" and type="countries_of_operation"). Possible variants of the types: project,site,field,concession,contract,commodity,country_of_incorporation,countries_of_operation. |
 
 **Response Attribute**
