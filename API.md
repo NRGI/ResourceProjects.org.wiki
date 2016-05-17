@@ -40,5 +40,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Company Group By ID | GET Company Group By ID]] `companyGroupData/{id}`
 
-[[GET Country By ID | GET Country By ID]] `countries/{id}`
+[[GET Country ID | GET Country ID]] `countries/{id}`
+
+[[GET Country By ID | GET Country By ID]] `countrycommodity/{id}`
 
