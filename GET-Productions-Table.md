@@ -18,7 +18,7 @@
             _id: String,
             production_year: Integer,
             production_volume: Integer,
-            pproduction_unit: String,
+            production_unit: String,
             production_commodity: 
                 {
                     _id: String,
@@ -59,7 +59,7 @@ HTTP Status Code 200
             _id: "5710022fbd08c40100ac1b62",
             production_year: 2014,
             production_volume: 184000,
-            pproduction_unit: "tons",
+            production_unit: "tons",
             production_commodity: 
                 {
                     _id: "57100132bd08c40100abf54b",
