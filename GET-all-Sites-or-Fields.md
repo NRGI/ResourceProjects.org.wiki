@@ -9,7 +9,7 @@
 |---|---|
 |limit|It limit the search. Default is 50. Eg. sites/50/0|
 |skip|Offset of next page result. Default is 0. Eg. sites/50/0|
-|field||
+|field| Boolean parameter. Value "true" returns fields, value "false" returns sites|
 
 
 **Response Attribute**
