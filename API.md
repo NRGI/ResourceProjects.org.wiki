@@ -49,6 +49,23 @@ API Endpoint: http://resourceprojects.org/api/
 [[GET Site or Field By ID | GET Site or Field By ID]] `sites/{id}`
 
 
+[[DELETE Concession | DELETE Concession]] `concessions/{id}`
+
+[[DELETE Project | DELETE Project]] `projects/{id}`
+
+[[DELETE Company | DELETE Company]] `companies/{id}`
+
+[[DELETE Company group | DELETE Company group]] `companyGroups/{id}`
+
+[[DELETE Commodity | DELETE Commodity]] `commodities/{id}`
+
+[[DELETE Country | DELETE Country]] `countries/{id}`
+
+[[DELETE Source | DELETE Source]] `sources/{id}`
+
+[[DELETE Source Type | DELETE Source Type]] `sources/{id}`
+
+[[DELETE Site or Field | DELETE Site or Field]] `sourcetypes/{id}`
 
 
 
