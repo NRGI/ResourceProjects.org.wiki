@@ -2,10 +2,6 @@
 
 `logout`
 
-**Resource URI**
-
-`logout`
-
 **HTTP POST**
 
 **Request Payload**
