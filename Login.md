@@ -2,10 +2,6 @@
 
 `login`
 
-**Resource URI**
-
-`users/{id}`
-
 **Response Attribute**
 
 ```
