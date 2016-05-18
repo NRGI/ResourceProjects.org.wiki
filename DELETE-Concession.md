@@ -1,6 +1,6 @@
 **Resource URI**
 
-`/coordinate/{type}/{id}`
+`/projects/{id}`
 
 **Resource Properties**
 
