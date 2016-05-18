@@ -1,3 +1,5 @@
+Deleting is available to the user with admin rights only
+
 **Resource URI**
 
 `/countries/{id}`
