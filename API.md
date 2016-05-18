@@ -88,6 +88,22 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[DELETE Site or Field | DELETE Site or Field]] `sites/{id}`
 
+[[GET All Users | GET All Users ]] `users`
+
+[[GET User By ID | GET User By ID ]] `users/{id}`
+
+[[GET User list By ID | GET User list By ID ]] `user-list/{id}`
+
+[[POST User | POST User ]] `users`
+
+[[PUT User | PUT User ]] `users`
+
+[[DELETE User | DELETE User ]] `users/{id}`
+  
+[[Login | Login ]] `login`
+
+[[Logout | Logout ]] `logout`
+
 [[GET Datasets | GET Datasets]] `datasets`
 
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
