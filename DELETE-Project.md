@@ -6,7 +6,7 @@
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the projects. |
+|id |A string that uniquely identifies the project. |
 
 **HTTP DELETE**
 
