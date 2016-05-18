@@ -21,8 +21,6 @@ Is available to the user with admin rights only.
 
 **HTTP POST**
 
-*Default Request*
-
 **Request Payload**
 
 ```
@@ -45,6 +43,8 @@ Is available to the user with admin rights only.
     ]
 }
 ```
+
+*Default Request*
 
 `curl -X "POST" http://end-point-uri/users`
 
