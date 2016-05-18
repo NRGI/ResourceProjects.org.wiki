@@ -6,7 +6,7 @@
 
 |Property|Description   |
 |---|---|
-|id |A string that uniquely identifies the concessions. |
+|id |A string that uniquely identifies the concession. |
 
 **HTTP DELETE**
 
