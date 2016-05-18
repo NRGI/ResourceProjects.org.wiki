@@ -4,21 +4,6 @@ Is available to the user with admin rights only.
 
 `users`
 
-**Request Payload**
-
-```
-{
-    first_name: String,
-    last_name: String,
-    username: String,
-    email: String,
-    salt: String,
-    created_by: String,    
-    creation_date: String,  
-    role: Array
-}
-```
-
 **HTTP POST**
 
 **Request Payload**
