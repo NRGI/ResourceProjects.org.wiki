@@ -12,8 +12,6 @@
 
 [[POST Source | POST Source]] `sources`
 
-[[POST Source Type | POST Source Type]] `sourcetypes`
-
 [[POST Site or Field | POST Site or Field]] `sites`
 
 [[PUT Concession | PUT Concession]] `concessions`
@@ -29,7 +27,5 @@
 [[PUT Country | PUT Country]] `countries`
 
 [[PUT Source | PUT Source]] `sources`
-
-[[PUT Source Type | PUT Source Type]] `sourcetypes`
 
 [[PUT Site or Field | PUT Site or Field]] `sites`
