@@ -1,6 +1,6 @@
 **Resource URI**
 
-`/projects/{id}`
+`/concessions/{id}`
 
 **Resource Properties**
 
@@ -13,7 +13,7 @@
 *Default Request*
 
 
-`curl -X "DELETE" http://end-point-uri/projects/570f7c74935d3b3dd5dbe702`
+`curl -X "DELETE" http://end-point-uri/concessions/570f7c74935d3b3dd5dbe702`
 
 Response
 
