@@ -10,8 +10,6 @@
 
 [[POST Country | POST Country]] `countries`
 
-[[POST Source | POST Source]] `sources`
-
 [[POST Site or Field | POST Site or Field]] `sites`
 
 [[PUT Concession | PUT Concession]] `concessions`
@@ -25,7 +23,5 @@
 [[PUT Commodity | PUT Commodity]] `commodities`
 
 [[PUT Country | PUT Country]] `countries`
-
-[[PUT Source | PUT Source]] `sources`
 
 [[PUT Site or Field | PUT Site or Field]] `sites`
