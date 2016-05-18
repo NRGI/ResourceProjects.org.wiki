@@ -87,3 +87,18 @@ API Endpoint: http://resourceprojects.org/api/
 [[DELETE Source Type | DELETE Source Type]] `sourcetypes/{id}`
 
 [[DELETE Site or Field | DELETE Site or Field]] `sites/{id}`
+
+[[GET Datasets | GET Datasets]] `datasets`
+
+[[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
+
+[[GET Datasets By ID | GET Datasets By ID]] `datasets/{id}`
+
+[[GET Reporting | GET Reporting]] `admin/etl/datasets/{dataset_id}/actions/{action_id}/report`
+
+[[Create a dataset | Create a dataset]] `datasets` 
+
+[[Start an ETL step | Start an ETL step]] `datasets/{id}/actions` 
+
+[[GET test data | GET test data]] `testdata` 
+
