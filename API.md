@@ -70,6 +70,10 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Coordinates | GET Coordinates]] `coordinate/{type}/{id}`
 
+[[POST Source Type | POST Source Type ]] `sourcetypes`
+
+[[PUT Source Type | PUT Source Type ]] `sourcetypes`
+
 [[DELETE Concession | DELETE Concession]] `concessions/{id}`
 
 [[DELETE Project | DELETE Project]] `projects/{id}`
