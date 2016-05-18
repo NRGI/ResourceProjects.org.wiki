@@ -22,6 +22,7 @@ Is available to the user with admin rights only.
 **HTTP POST**
 
 *Default Request*
+
 **Request Payload**
 
 ```
