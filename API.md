@@ -1,5 +1,5 @@
 # Overview
-the Resource Projects API is a RESTful webservice that returns JSON data.
+The Resource Projects API is a RESTful webservice that returns JSON data.
 
 API Endpoint: http://resourceprojects.org/api/
 
