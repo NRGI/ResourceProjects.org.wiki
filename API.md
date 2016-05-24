@@ -1,7 +1,9 @@
 # Overview
+the Resource Projects API is a RESTful webservice that returns JSON data.
 
 API Endpoint: http://resourceprojects.org/api/
 
+# Routes
 [[GET all Contracts | GET all Contracts]] `contracts/{limit}/{skip}`
 
 [[GET Contract By ID | GET Contract By ID]] `contracts/{id}`
@@ -125,4 +127,3 @@ API Endpoint: http://resourceprojects.org/api/
 [[Start an ETL step | Start an ETL step]] `datasets/{id}/actions` 
 
 [[GET test data | GET test data]] `testdata` 
-
