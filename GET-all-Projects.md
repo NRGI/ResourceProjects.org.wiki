@@ -106,7 +106,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
 *Default Request*
 
 
-`curl -GET http://end-point-uri/commodities/50/0`
+`curl -GET http://end-point-uri/projects/50/0`
 
 Response
 
