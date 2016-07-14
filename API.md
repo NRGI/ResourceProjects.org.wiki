@@ -14,6 +14,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Projects | GET all Projects]] `projects/{limit}/{skip}`
 
+[[GET all Projects within a country | GET all Projects within a country]] `projects/{iso2}/{limit}/{skip}`
+
 [[GET Project By ID | GET Project By ID]] `projects/{id}`
 
 [[GET all Companies | GET all Companies]] `companies/{limit}/{skip}`
