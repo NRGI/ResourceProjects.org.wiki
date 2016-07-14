@@ -110,7 +110,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/{c
 *Default Request*
 
 
-`curl -GET http://end-point-uri/projects/50/0`
+`curl -GET http://end-point-uri/projects/MX/50/0`
 
 Response
 
