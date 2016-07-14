@@ -116,6 +116,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[Logout | Logout ]] `logout`
 
+[[GET lists total # of varified, context and disclosure projects | GET lists total # of varified, context and disclosure projects]] `summary_stats`
+
 [[GET Datasets | GET Datasets]] `datasets`
 
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
