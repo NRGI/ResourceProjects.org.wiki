@@ -116,6 +116,12 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[Logout | Logout ]] `logout`
 
+[[About | About ]] `about`
+
+[[Glossary | Glossary ]] `glossary`
+
+[[Landing | Landing ]] `landing`
+
 [[GET lists total # of varified, context and disclosure projects | GET lists total # of varified, context and disclosure projects]] `summary_stats`
 
 [[GET sum of payment records | GET sum of payment records]] `sum_of_payments`
