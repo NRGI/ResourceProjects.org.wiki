@@ -122,6 +122,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET latest 10 additons Projects and Sources | GET latest 10 additons Projects and Sources]] `last_added`
 
+[[GET Payments | GET Payments]] `payments`
+
 [[GET Datasets | GET Datasets]] `datasets`
 
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
