@@ -13,6 +13,7 @@ if type='country'
 |Property|Description   |
 |---|---|
 |id |A string that uniquely identifies. |
+|iso2 |2 digit ISO country code |
 |type | Collection type( for example, request for getting productions are called at country page. productions have following type="country"). Possible variants of the types: project,site,field,concession,contract,commodity. |
 **Response Attribute**
 
