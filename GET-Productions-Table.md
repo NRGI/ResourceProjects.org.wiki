@@ -1,6 +1,9 @@
 **Resource URI**
 
 `/prod_table/{type}/{id}`
+OR
+if type='country'
+`/prod_table/{type}/{iso2}`
 
 **Resource Properties**
 
