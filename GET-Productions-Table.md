@@ -6,7 +6,7 @@ OR
 
 if type='country'
 
-`/prod_table/{type}/{iso2}`
+`/prod_table/country/{iso2}`
 
 **Resource Properties**
 
