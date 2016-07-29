@@ -1,6 +1,7 @@
 **Resource URI**
 
 `/transfer_table/{type}/{id}`
+
 OR
 
 if type='country'
