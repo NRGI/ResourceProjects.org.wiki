@@ -52,7 +52,13 @@ if type='country'
 *Default Request*
 
 
-`curl -GET http://end-point-uri/prod_table/country/57100133bd08c40100abf6de`
+`curl -GET http://end-point-uri/prod_table/project/57100133bd08c40100abf6de`
+
+OR
+
+if type='country'
+
+`curl -GET http://end-point-uri/transfer_table/country/AD`
 
 Response
 
