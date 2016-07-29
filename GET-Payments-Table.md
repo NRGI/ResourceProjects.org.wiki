@@ -1,12 +1,18 @@
 **Resource URI**
 
 `/transfer_table/{type}/{id}`
+OR
+
+if type='country'
+
+`/prod_table/{type}/{iso2}`
 
 **Resource Properties**
 
 |Property|Description   |
 |---|---|
 |id |A string that uniquely identifies. |
+|iso2 |2 digit ISO country code |
 |type | Collection type( for example, request for getting payments are called at country page. payments have following type="country" ). Possible variants of the types: project,site,field,concession,contract,commodity,country, companies. |
 **Response Attribute**
 
@@ -43,7 +49,13 @@
 *Default Request*
 
 
-`curl -GET http://end-point-uri/transfer_table/country/57100133bd08c40100abf6de`
+`curl -GET http://end-point-uri/transfer_table/project/57100133bd08c40100abf6de`
+
+OR
+
+if type='country'
+
+`curl -GET http://end-point-uri/transfer_table/country/AD`
 
 Response
 
