@@ -1,6 +1,7 @@
 **Resource URI**
 
 `/prod_table/{type}/{id}`
+
 OR
 
 if type='country'
