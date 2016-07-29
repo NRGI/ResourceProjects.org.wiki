@@ -60,9 +60,9 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Projects Table | GET Projects Table]] `project_table/{type}/{id}`
 
-[[GET Productions Table | GET Productions Table]] `prod_table/{type}/{id}`
+[[GET Productions Table | GET Productions Table]] `prod_table/{type}/{id}` OR if type='country' `prod_table/{type}/{iso2}`
 
-[[GET Payments Table | GET Payments Table]] `transfer_table/{type}/{id}`
+[[GET Payments Table | GET Payments Table]] `transfer_table/{type}/{id}` OR if type='country' `prod_table/{type}/{iso2}`
 
 [[GET Sources Table | GET Sources Table]] `source_table/{type}/{id}`
 
