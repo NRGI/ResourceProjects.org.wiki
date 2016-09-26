@@ -32,6 +32,15 @@ if type='country'
             transfer_unit: String,
             transfer_value: Integer,
             transfer_level: String,
+            transfer_gov_entity: 
+                {
+                    _id: String,
+                    source_date: Date,
+                    source_name: String,
+                    source_type_id: String,
+                    source_url: String,
+                },
+            source: Array,
             transfer_audit_type: String,
             proj_site: 
                 {
@@ -77,6 +86,15 @@ HTTP Status Code 200
             transfer_unit: "USD",
             transfer_value: 1823000,
             transfer_level: "project",
+            transfer_gov_entity: "transfer_gov_entity",
+            source: 
+                {
+                    _id: "57e8bce234c13301106b3566",
+                    source_date: "2015-09-18T00:00:00.000Z",
+                    source_name: "BHP Billiton Economic contribution and payments to governments Report 2015",
+                    source_type_id: "56e873691d1d2a3824141427",
+                    source_url: "http://www.bhpbilliton.com/~/media/bhp/documents/investors/annual-reports/2015/bhpbillitoneconomiccontributionandpaymentstogovernments2015.pdf?la=en",
+                },
             transfer_audit_type: "company_payment",
             proj_site: 
                 {
