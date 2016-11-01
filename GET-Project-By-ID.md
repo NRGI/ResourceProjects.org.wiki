@@ -42,8 +42,6 @@ It gives the data of project like project title, aliases, country, commodities a
             retrieve_date: Date,
             source_date: Date
         },
-    description: String,
-    _keywords: Array,
     proj_status: [
         {
             source: String, 
@@ -52,17 +50,6 @@ It gives the data of project like project title, aliases, country, commodities a
             string: String
         }
     ],
-    proj_company_share: Array,
-    proj_operated_by: Array,
-    proj_coordinates: [
-        {   
-            source: String,
-            loc: Array, 
-            _id: String,
-            timestamp: Date
-        }
-    ],
-    proj_address: Array,
     proj_commodity: [
         {
             source: String,
@@ -175,32 +162,6 @@ HTTP Status Code 200
             retrieve_date: "2016-05-12T07:39:08.723Z",
             source_date: "2016-05-12T07:39:08.723Z"
         },
-    description: "<p>yes</p><p>no</p>",
-    _keywords: [
-        "agn"
-    ],
-    proj_status: [
-        {
-            source: "56747e060e8cc07115200ee6", 
-            _id: "56f8c98288a70246147090dd",
-            timestamp: "2016-03-28T06:04:49.828Z",
-            string: "development"
-        }
-    ],
-    proj_company_share: [ ],
-    proj_operated_by: [ ],
-    proj_coordinates: [
-        {   
-            source: "56747e060e8cc07115200ee6",
-            loc: [
-                79.22885591,
-                -44.84381911
-            ], 
-            _id: "56f8c98288a70246147090de",
-            timestamp: "2016-03-28T06:04:49.711Z"
-        }
-    ],
-    proj_address: [ ],
     proj_commodity: [
         {
             source: "56747e060e8cc07115200ee3",
