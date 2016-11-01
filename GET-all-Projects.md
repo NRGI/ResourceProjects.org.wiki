@@ -47,8 +47,6 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
                retrieve_date: Date,
                source_date: Date 
             },
-         description: String,
-         _keywords: Array,
          proj_status: 
             {
                source: String,
@@ -56,16 +54,6 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
                timestamp: Date,
                string: String
             },
-         proj_company_share: Array,
-         proj_operated_by: Array,
-         proj_coordinates: [
-           {
-               source: String,
-               loc: Array,
-               _id: String,
-               timestamp: Date
-            }
-         ],
          proj_address: Array,
          proj_commodity: Array,
          proj_country: [
@@ -94,7 +82,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
           field_count: Integer,
           concession_count: Integer,
           transfer_count: Integer,
-          production_count_count: Integer,
+          production_count: Integer,
           verified: String,
      }
   ]
@@ -141,19 +129,11 @@ HTTP Status Code 200
                source_notes:"notes notes notes notes notes notes 
                                notes notes notes notes notes notes 
                                notes notes",      
-               staged: true,
-               possible_duplicate: false,
                create_date: "2016-05-12T07:39:08.723Z",
                create_author: [ "569976c21dad48f614cc8126" ],
                retrieve_date: "2016-05-12T07:39:08.723Z",
                source_date: "2016-05-12T07:39:08.723Z" 
             },
-         description: "<p>yes</p><p>no</p>",
-         _keywords: [        
-            "alpamarca",
-            "rio",
-            "pallanga"
-         ],
          proj_status: 
             {
                source: "56747e060e8cc07115200ee6",
@@ -161,20 +141,6 @@ HTTP Status Code 200
                timestamp: "2016-03-28T06:04:49.828Z",
                string: "production"
             },
-         proj_company_share: [ ],
-         proj_operated_by: [ ],
-         proj_coordinates: [
-           {
-               source: "56747e060e8cc07115200ee6",
-               loc: [
-                   -94.09667961,
-                   -43.52395855
-               ],
-               _id: "56f8c98288a70246147090e7",
-               timestamp: "2016-03-28T06:04:49.711Z"
-            },
-         ],
-         proj_address: [ ],
          proj_commodity: [ ],
          proj_country: [
            {
@@ -204,7 +170,7 @@ HTTP Status Code 200
           field_count: 0,
           concession_count: 0,
           transfer_count: 0,
-          production_count_count: 0,
+          production_count: 0,
           verified: "payment",
      },
      ...
