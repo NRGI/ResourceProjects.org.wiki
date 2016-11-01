@@ -16,6 +16,8 @@ It gives the data of contract like contract title, concessions, country and so o
 {
   _id: String,
   contract_id: String,
+  contract_title: String,
+  contract_url: String,
   rc_info: 
     {
       contract_name: String,
@@ -44,13 +46,6 @@ It gives the data of contract like contract title, concessions, country and so o
           name: String,
           _id: String,
           country_aliases: Array
-        },
-      concession_type: 
-        {
-          source: String,
-          string: String,
-          _id: String,
-          timestamp: Date
         },
       concession_commodities: [
         {
@@ -112,6 +107,8 @@ HTTP Status Code 200
 {
   _id: "56fcd5f0641ff90100865675",
   contract_id: "ocds-591adf-GH1577304824RC",
+  contract_title: "ocds-591adf-GH1577304824RC",
+  contract_url: "ocds-591adf-GH1577304824RC",
   rc_info: 
     {
       contract_name: "Tullow, Sabre, Kosmos, Ghana, 2006",
