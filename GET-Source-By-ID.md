@@ -20,12 +20,10 @@ It gives the data of source.
     source_url: String,
     source_archive_url: String,
     source_notes: String,
-    staged: Boolean (true or false),
-    possible_duplicate: Boolean (true or false),
     create_date: Date,
     create_author: Array, 
-    retrieve_date: Date,
-    retrieve_date: Date   
+    retrieve_date: Date 
+    source_date: Date 
 }
 ```
 
@@ -48,11 +46,9 @@ HTTP Status Code 200
     source_url: "https://databox.worldbank.org/resource/yd4g-ie4d.json",
     source_archive_url: "https://drive.google.com/open?id=0BwqM4Vkn0yovekt4dXJPRlRVamM",
     source_notes: " ",
-    staged: true,
-    possible_duplicate: false,
     create_date: "2016-03-31T07:43:30.275Z",
     create_author: [ ], 
     retrieve_date: "2016-02-17T00:00:00.000Z",
-    retrieve_date: "2014-07-14T00:00:00.000Z"   
+    source_date: "2014-07-14T00:00:00.000Z"   
 }
 ```
