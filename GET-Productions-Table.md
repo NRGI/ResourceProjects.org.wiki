@@ -28,12 +28,10 @@ if type='country'
             production_commodity: 
                 {
                     _id: String,
-                    production_commodity: String,
+                    commodity_name: String,
                     commodity_id: String
                 },
-            production_price: Number,
-            production_price_unit: String,
-            production_level: Number,
+            production_level: String,
             proj_site:[
                 {
                     name: String,
@@ -75,11 +73,9 @@ HTTP Status Code 200
             production_commodity: 
                 {
                     _id: "57100132bd08c40100abf54b",
-                    production_commodity: "Aluminum",
+                    commodity_name: "Aluminum",
                     commodity_id: "aluminum"
                 },
-            production_price: 154,
-            production_price_unit: "USD",
             production_level: "project",
             proj_site:[
                 {
