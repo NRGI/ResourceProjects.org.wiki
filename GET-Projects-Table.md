@@ -27,8 +27,7 @@
                            name: String,
                            _id: String,
                            country_aliases: Array
-                        }
-                    _id: String,
+                        },
                     timestamp: Date
                 }
             ],
@@ -43,7 +42,6 @@
                             commodity_id: String,
                             commodity_aliases: Array
                          },
-                    _id: String,
                     timestamp: Date     
                 }   
             ],
@@ -51,11 +49,12 @@
                 {
                     source: String,
                     _id: String,
+                    startTimestamp: Date,
                     timestamp: Date,
                     string: String     
                 }
             ],        
-            companies: Integer
+            companies: Array
         }
     ]
 }    
@@ -89,7 +88,6 @@ HTTP Status Code 200
                            _id: "57100133bd08c40100abf6de",
                            country_aliases: [ ]
                         }
-                    _id: "57100227bd08c40100ac1654",
                     timestamp: "2016-04-14T20:44:33.814Z"
                 }
             ],
@@ -104,7 +102,6 @@ HTTP Status Code 200
                             commodity_id: "platinum",
                             commodity_aliases: [ ]
                          },
-                    _id: "57100227bd08c40100ac1652",
                     timestamp: "2016-04-14T20:44:33.814Z"     
                 }   
             ],
@@ -112,11 +109,17 @@ HTTP Status Code 200
                 {
                     source: "57100211bd08c40100ac0489",
                     _id: "57100227bd08c40100ac1653",
+                    startTimestamp: "1992-01-01T00:00:00.000Z",
                     timestamp: null,
                     string: "exploration"     
                 }
             ],        
-            companies: 1
+            companies: [
+                {
+                    _id: "580defc1ca9ab2a23e01d634",
+                    company_name: "Albidon Limited"
+                }
+            ]
         },
         ...
     ]
