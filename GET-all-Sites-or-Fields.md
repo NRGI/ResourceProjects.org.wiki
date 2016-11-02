@@ -23,7 +23,6 @@
          site_name: String,
          site_established_source: String,
          description: String,
-         _keywords: Array,
          site_status: 
              {
                  source: String,
@@ -107,9 +106,6 @@ HTTP Status Code 200
          site_name: ""Obuasi"",
          site_established_source: "56fcd3d8be65cd01000bd79c",
          description: String,
-         _keywords: [
-             "obuasi"
-         ],
          site_status: 
              {
                  source: "56fcd3d8be65cd01000bd79c",
