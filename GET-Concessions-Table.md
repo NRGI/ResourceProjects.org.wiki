@@ -43,7 +43,6 @@
                             commodity_id: String,
                             commodity_aliases: Array
                          },
-                    _id: String,
                     timestamp: Date     
                 }   
             ]
@@ -95,7 +94,6 @@ HTTP Status Code 200
                             commodity_id: "ferrochrome",
                             commodity_aliases: [ ]
                          },
-                    _id: "56f8c98288a7024614708fd7",
                     timestamp: "2016-03-28T06:04:49.711Z"     
                 }   
             ]
