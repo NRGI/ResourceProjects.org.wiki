@@ -106,11 +106,11 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Projects | GET Projects]] `all_projects`
 
-[[GET Transfer Filters | GET Transfer Filters]] `transfer_filters/:country`
+[[GET Transfer Filters | GET Transfer Filters]] `transfer_filters/{country}`
 
-[[GET Payments by Project | GET Payments by Project]] `transfers/:limit/:skip`
+[[GET Payments by Project | GET Payments by Project]] `transfers/{limit}/{skip}`
 
-[[GET Payments by Recipient | GET Payments by Recipient]] `transfersGov/:limit/:skip`
+[[GET Payments by Recipient | GET Payments by Recipient]] `transfersGov/{limit}/{skip}`
 
 [[GET Duplicates | GET Duplicates]] `duplicates`
 
