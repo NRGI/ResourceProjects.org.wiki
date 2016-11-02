@@ -70,13 +70,13 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[PUT Source Type | PUT Source Type ]] `sourcetypes`
 
-[[POST Source | POST Source ]] `sources`
+--[[POST Source | POST Source ]] `sources`
 
-[[PUT Source | PUT Source ]] `sources`
+--[[PUT Source | PUT Source ]] `sources`
 
-[[DELETE Concession | DELETE Concession]] `concessions/{id}`
+--[[DELETE Concession | DELETE Concession]] `concessions/{id}`
 
-[[DELETE Project | DELETE Project]] `projects/{id}`
+--[[DELETE Project | DELETE Project]] `projects/{id}`
 
 [[DELETE Company | DELETE Company]] `companies/{id}`
 
