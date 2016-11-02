@@ -104,7 +104,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Datasets | GET Datasets]] `datasets`
 
-[[GET All Projects | GET All Projects]] `all_projects`
+[[GET Projects | GET Projects]] `all_projects`
 
 [[GET Transfer Filters | GET Transfer Filters]] `transfer_filters/:country`
 
