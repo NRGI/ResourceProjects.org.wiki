@@ -46,8 +46,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Site or Field By ID | GET Site or Field By ID]] `sites/{id}`
 
-[[GET Project Map | GET Project Map]] `projects/`
-
 [[GET Site Map | GET Site Map]] `sites/map/{field}`
 
 [[GET Companies Table | GET Companies Table]] `company_table/{type}/{id}`
