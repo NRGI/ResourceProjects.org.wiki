@@ -23,24 +23,29 @@ if type='country'
         {
             _id: String,
             transfer_year: Integer,
+            company: 
+               {
+                   _id: Integer,
+                   company_name: String
+               },
             country:
                 {
                     name: String,
                     iso2: String
-                }
+                },
+            source:
+                {
+                    _id: Integer,
+                    source_date: Date,
+                    source_name: String,
+                    source_type_id: Integer,
+                    source_url: String
+                },
             transfer_type: String,
             transfer_unit: String,
             transfer_value: Integer,
             transfer_level: String,
-            transfer_gov_entity: 
-                {
-                    _id: String,
-                    source_date: Date,
-                    source_name: String,
-                    source_type_id: String,
-                    source_url: String,
-                },
-            source: Array,
+            transfer_gov_entity: String,
             transfer_audit_type: String,
             proj_site: 
                 {
@@ -77,24 +82,29 @@ HTTP Status Code 200
         {
             _id: "57156908a6565c01006341f8",
             transfer_year: 2015,
+            company: 
+               {
+                   _id: "580df27a8c2de3b25f97efc7",
+                   company_name: "Ampolex (Cepu) PTE. Ltd"
+               },
             country:
                 {
                     name: "South Africa",
                     iso2: "ZA"
-                }
+                },
+            source:
+                {
+                    _id: "580df2798c2de3b25f97ef8a",
+                    source_date: "2010-01-01T00:00:00.000Z",
+                    source_name: "Indonesia2010",
+                    source_type_id: "56e873691d1d2a3824141428",
+                    source_url: "https://eiti.org/report/indonesia/2010"
+                },
             transfer_type: "Royalties",
             transfer_unit: "USD",
             transfer_value: 1823000,
             transfer_level: "project",
             transfer_gov_entity: "transfer_gov_entity",
-            source: 
-                {
-                    _id: "57e8bce234c13301106b3566",
-                    source_date: "2015-09-18T00:00:00.000Z",
-                    source_name: "BHP Billiton Economic contribution and payments to governments Report 2015",
-                    source_type_id: "56e873691d1d2a3824141427",
-                    source_url: "http://www.bhpbilliton.com/~/media/bhp/documents/investors/annual-reports/2015/bhpbillitoneconomiccontributionandpaymentstogovernments2015.pdf?la=en",
-                },
             transfer_audit_type: "company_payment",
             proj_site: 
                 {
