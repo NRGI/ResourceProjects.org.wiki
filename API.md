@@ -42,6 +42,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Source By ID | GET Source By ID]] `sources/{id}`
 
+[[GET all Source Types| GET all Source Types]] `sourcetypes/{limit}/{skip}`
+
 [[GET all Sites or Fields | GET all Sites or Fields]] `sites/{limit}/{skip}/{field}`
 
 [[GET Site or Field By ID | GET Site or Field By ID]] `sites/{id}`
