@@ -45,8 +45,8 @@ HTTP Status Code 200
             lng: -44.84381911,
             message: "Agnes",
             timestamp: "2016-03-28T06:04:49.711Z",
-            type: "project",
-            id: "ad-agne-11geq3"
+            type: "site",
+            id: "580df2a38c2de3b25f97fed9"
         },
         ...
     ]
