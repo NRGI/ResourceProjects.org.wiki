@@ -104,6 +104,28 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Datasets | GET Datasets]] `datasets`
 
+[[GET All Projects | GET All Projects]] `all_projects`
+
+[[GET Transfer Filters | GET Transfer Filters]] `transfer_filters/:country`
+
+[[GET Payments by Project | GET Payments by Project]] `transfers/:limit/:skip`
+
+[[GET Payments by Recipient | GET Payments by Recipient]] `transfersGov/:limit/:skip`
+
+[[GET Duplicates | GET Duplicates]] `duplicates`
+
+[[ Resolve | Resolve]] `resolve`
+
+[[ Sunburst Chart on Payments by Recipient | Sunburst Chart on Payments by Recipient]] `transfer_by_gov`
+
+[[ Sunburst Chart on Payments by Project | Sunburst Chart on Payments by Project]] `transfers`
+
+[[ Treemap on Payments by Company | Treemap on Payments by Company]] `treemap`
+
+[[ Pie Chart | Pie Chart]] `pie_chart`
+
+[[ Destroy | Destroy]] `destroy`
+
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
 
 [[GET Datasets By ID | GET Datasets By ID]] `datasets/{id}`
