@@ -28,7 +28,6 @@
                            _id: String,
                            country_aliases: Array
                         }
-                    _id: String,
                     timestamp: Date
                 }
             ],
@@ -43,7 +42,6 @@
                             commodity_id: String,
                             commodity_aliases: Array
                          },
-                    _id: String,
                     timestamp: Date     
                 }   
             ],
@@ -89,7 +87,6 @@ HTTP Status Code 200
                            _id: "57100133bd08c40100abf6de",
                            country_aliases: [ ]
                         }
-                    _id: "57100216bd08c40100ac077d",
                     timestamp: "2016-04-14T20:44:33.814Z"
                 }
             ],
@@ -104,7 +101,6 @@ HTTP Status Code 200
                             commodity_id: "aluminum",
                             commodity_aliases: [ ]
                          },
-                    _id: "57100216bd08c40100ac077b",
                     timestamp: "2016-04-14T20:44:33.814Z"     
                 }   
             ],
