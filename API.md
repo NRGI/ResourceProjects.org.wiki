@@ -70,28 +70,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[PUT Source Type | PUT Source Type ]] `sourcetypes`
 
---[[POST Source | POST Source ]] `sources`
-
---[[PUT Source | PUT Source ]] `sources`
-
---[[DELETE Concession | DELETE Concession]] `concessions/{id}`
-
---[[DELETE Project | DELETE Project]] `projects/{id}`
-
-[[DELETE Company | DELETE Company]] `companies/{id}`
-
-[[DELETE Company group | DELETE Company group]] `companyGroups/{id}`
-
-[[DELETE Commodity | DELETE Commodity]] `commodities/{id}`
-
-[[DELETE Country | DELETE Country]] `countries/{id}`
-
-[[DELETE Source | DELETE Source]] `sources/{id}`
-
-[[DELETE Source Type | DELETE Source Type]] `sourcetypes/{id}`
-
-[[DELETE Site or Field | DELETE Site or Field]] `sites/{id}`
-
 [[GET All Users | GET All Users ]] `users`
 
 [[GET User By ID | GET User By ID ]] `users/{id}`
