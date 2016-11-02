@@ -72,11 +72,11 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[PUT Source Type | PUT Source Type ]] `sourcetypes`
 
+[[DELETE Source Type | DELETE Source Type ]] `sourcetypes`
+
 [[GET All Users | GET All Users ]] `users`
 
 [[GET User By ID | GET User By ID ]] `users/{id}`
-
-[[GET User list By ID | GET User list By ID ]] `user-list/{id}`
 
 [[POST User | POST User ]] `users`
 
