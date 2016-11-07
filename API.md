@@ -112,9 +112,9 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Payments by Recipient | GET Payments by Recipient]] `transfersGov/{limit}/{skip}`
 
-[[GET Duplicates | GET Duplicates]] `duplicates`
+[[GET Duplicates | GET Duplicates]] `duplicates/{type}/{limit}/{skip}`
 
-[[ Resolve | Resolve]] `resolve`
+[[ Resolve | Resolve]] `resolve/{type}`
 
 [[ Sunburst Chart on Payments by Recipient | Sunburst Chart on Payments by Recipient]] `transfer_by_gov`
 
