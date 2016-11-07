@@ -122,7 +122,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[ Treemap on Payments by Company | Treemap on Payments by Company]] `treemap`
 
-[[ Pie Chart | Pie Chart]] `pie_chart`
+[[ Pie Chart | Pie Chart]] `pie_chart?{transfer_unit}&{transfer_year}`
 
 [[ Destroy | Destroy]] `destroy`
 
