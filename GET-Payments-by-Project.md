@@ -43,7 +43,9 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
           transfer_type: String,
           transfer_unit: String,
           transfer_value: Integer,
-          transfer_year: Integer
+          transfer_year: Integer,
+          transfer_level: String,
+          transfer_gov_entity: String
      }
    ]
 }
@@ -91,6 +93,8 @@ HTTP Status Code 200
           transfer_unit: "USD",
           transfer_value: 5964000,
           transfer_year: 2015
+          transfer_level: "project",
+          transfer_gov_entity: "AFIP DIRECCIÓN GENERAL IMPOSITIVA"
      }, 
      ...
    ]
