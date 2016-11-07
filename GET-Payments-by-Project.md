@@ -21,7 +21,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
       {
           _id: String,
           company: {
-              _id: Integer,
+              _id: String,
               company_name: String
           },
           country: {
@@ -34,7 +34,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
               type: String
           },
           source: {
-              _id: Integer,
+              _id: String,
               source_date: Date,
               source_name: String,
               source_type_id: Integer,
@@ -64,7 +64,7 @@ HTTP Status Code 200
 
 ```
 {
-   count: Integer,
+   count: 10,
    data: [
       {
           _id: "581c4b0acab60b000f20d1bc",
