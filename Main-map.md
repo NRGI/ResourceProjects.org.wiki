@@ -20,7 +20,8 @@ Getting main map.
         }
    ],
    world: Topology
-}```
+}
+```
 
 **HTTP GET**
 
@@ -48,3 +49,4 @@ HTTP Status Code 200
    ],
    world: Topology
 }
+```
