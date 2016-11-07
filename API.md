@@ -122,7 +122,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[ Pie Chart | Pie Chart]] `pie_chart?{transfer_unit}&{transfer_year}`
 
-[[ Destroy | Destroy]] `destroy`
+[[ Delete all data | Delete all data]] `destroy`
 
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
 
