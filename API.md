@@ -124,6 +124,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[ Delete all data | Delete all data]] `destroy`
 
+[[ Main map | Main map]] `main_map`
+
 [[GET Datasets | GET Datasets]] `datasets/{limit}/{skip}`
 
 [[GET Datasets By ID | GET Datasets By ID]] `datasets/{id}`
