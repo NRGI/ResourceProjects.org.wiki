@@ -24,28 +24,13 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
          proj_name: String,
          proj_established_source: 
             {
-               _id: String,
-               source_name: String,
-               source_type: String,
-               source_type_id: 
-                  {
-                     _id: String,
-                     source_type_name: String,
-                     source_type_id: String,
-                     source_type_authority: String,
-                     source_type_examples: String,
-                     source_type_url_type: String,
-                     source_type_display: Boolean (true or false)
-                   },
-               source_url: String,
-               source_archive_url: String,
-               source_notes: String,             
-               staged: Boolean (true or false),
-               possible_duplicate: Boolean (true or false),
-               create_date: Date,
-               create_author: Array,
-               retrieve_date: Date,
-               source_date: Date 
+                _id: String,
+                source_type_name: String,
+                source_type_id: String,
+                source_type_authority: String,
+                source_type_examples: String,
+                source_type_url_type: String,
+                source_type_display: Boolean (true or false)
             },
          proj_status: 
             {
@@ -54,30 +39,23 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
                timestamp: Date,
                string: String
             },
-         proj_address: Array,
          proj_commodity: Array,
          proj_country: [
            {
-               source: String,
-               country: 
-                  { 
-                     iso2: String,
-                     name: String,
-                     _id: String,
-                  },
-               _id: String,
-               timestamp: Date
+               iso2: String,
+               name: String,
+               country_aliases: Array,
+               _id: String
             },
          ],
-         proj_aliases: Array,
-         transfers_query: Array,
+         queries: Array,
          source_type: 
             {
                p:  Boolean (true or false),
                c:  Boolean (true or false)
             },
-          company_count: Integer,
-          companies: [
+         company_count: Integer,
+         companies: [
            {
                _id: String,
                company_aliases:Array,          
@@ -92,13 +70,9 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
                open_corporates_id: String
             }          
          ],
-          contract_count: Integer,
-          site_count: Integer,
-          field_count: Integer,
-          concession_count: Integer,
-          transfer_count: Integer,
-          production_count: Integer,
-          verified: String,
+         transfer_count: Integer,
+         production_count: Integer,
+         verified: String,
      }
   ]
 }
