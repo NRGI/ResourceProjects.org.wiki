@@ -1,5 +1,5 @@
 Getting list of the payments by project limited by 2 parameters "limit" and "skip".
-To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0/0')
+To get the whole list, please set limit=0 and skip=50000 (Resource URI: 'transfers/0/50000')
 
 **Resource URI**
 
@@ -9,7 +9,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
 
 |Parameter|Description   |
 |---|---|
-|limit|It limit the search. Default is 50. Eg. transfers/50/0|
+|limit|It limit the search. Default is 500. Eg. transfers/500/0|
 |skip|Offset of next page result. Default is 0. Eg. transfers/50/0|
 |filters|Filter by company(_id), country(_id),transfer_type,transfer_unit, transfer_year. Eg. transfers/50/0?company=585bbabf8bb3aa000f21230b&country=5808851f5e0ba42fc79bd51b&transfer_type=Tax&transfer_unit=USD&transfer_year=2015|
 
