@@ -17,6 +17,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
 ```
 {
    count: Integer,
+   errorList: Array,
    data: [
      {
          _id: String,
@@ -92,6 +93,7 @@ HTTP Status Code 200
 ```
 {
    count: 54,
+   errorList:[],
    data: [
      {
          _id: "570f7b1f935d3b3dd5dbe701",
