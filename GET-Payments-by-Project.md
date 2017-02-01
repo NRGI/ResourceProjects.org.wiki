@@ -3,21 +3,23 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
 
 **Resource URI**
 
-`transfers/{limit}/{skip}`
+`transfers/{limit}/{skip}?{filters}`
 
 **Resource Properties**
-
+http://resourceprojects.org/api/transfers/500/0?company=585bb7bf8bb3aa000f20a7c4&country=5808851f5e0ba42fc79bd551&transfer_type=Bonuses&transfer_unit=USD&transfer_year=2015
 |Parameter|Description   |
 |---|---|
 |limit|It limit the search. Default is 50. Eg. transfers/50/0|
 |skip|Offset of next page result. Default is 0. Eg. transfers/50/0|
+|filters|Filter by company(_id), country(_id),transfer_type,transfer_unit, transfer_year. Eg. transfers/50/0?company=585bbabf8bb3aa000f21230b&country=5808851f5e0ba42fc79bd51b&transfer_type=Tax&transfer_unit=USD&transfer_year=2015|
 
 **Response Attribute**
 
 ```
 {
    count: Integer,
-   data: [
+   errorList: Array,
+   transfers: [
       {
           _id: String,
           company: {
@@ -33,19 +35,12 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
               name: String,
               type: String
           },
-          source: {
-              _id: String,
-              source_date: Date,
-              source_name: String,
-              source_type_id: Integer,
-              source_url: String
-          },          
           transfer_type: String,
+          transfer_label: String,
           transfer_unit: String,
           transfer_value: Integer,
           transfer_year: Integer,
-          transfer_level: String,
-          transfer_gov_entity: String
+          transfer_level: String
      }
    ]
 }
@@ -56,7 +51,7 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
 *Default Request*
 
 
-`curl -GET http://end-point-uri/transfers/50/0`
+`curl -GET http://end-point-uri/transfers/50/0?transfer_unit=USD&transfer_year=2015`
 
 Response
 
@@ -65,7 +60,8 @@ HTTP Status Code 200
 ```
 {
    count: 10,
-   data: [
+   errorList: [],
+   transfers: [
       {
           _id: "581c4b0acab60b000f20d1bc",
           company: {
@@ -90,11 +86,12 @@ HTTP Status Code 200
           },          
           transfer_type: "License fees, rental fees, entry fees, and other considerations for licenses and/or
                          concessions",
+          
+          transfer_label: null,
           transfer_unit: "USD",
           transfer_value: 5964000,
           transfer_year: 2015
-          transfer_level: "project",
-          transfer_gov_entity: "AFIP DIRECCIÓN GENERAL IMPOSITIVA"
+          transfer_level: "project"
      }, 
      ...
    ]
