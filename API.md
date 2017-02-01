@@ -92,12 +92,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[Landing | Landing ]] `landing`
 
-[[GET lists total # of varified, context and disclosure projects | GET lists total # of varified, context and disclosure projects]] `summary_stats`
-
-[[GET sum of payment records | GET sum of payment records]] `sum_of_payments`
-
-[[GET latest 10 additons Projects and Sources | GET latest 10 additons Projects and Sources]] `last_added`
-
 [[GET Payments | GET Payments]] `payments`
 
 [[GET Projects | GET Projects]] `all_projects`
