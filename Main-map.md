@@ -12,14 +12,20 @@ Getting main map.
    data: [
        {
            _id: String,
-           country_aliases: Array,
            name: String,
            iso2: String,
            project_count: Integer,
            transfer_count: Integer
         }
    ],
-   world: Topology
+   world:  [
+       {
+           city: String,
+           iso2: String,
+           lat: Float,
+           long: Float
+        }
+   ]
 }
 ```
 
@@ -40,13 +46,21 @@ HTTP Status Code 200
    data: [
        {
            _id: "57d8a30b16026c0f0012bf76",
-           country_aliases: [],
            name: "Algeria",
            iso2: "DZ",
            project_count: 4,
            transfer_count: 6
-        }
+        },
+        ...
    ],
-   world: Topology
+   world: [
+       {
+           city: "Algeria",
+           iso2: "DZ",
+           lat: 42.50779,
+           long: 1.52109
+        },
+        ...
+   ]
 }
 ```
