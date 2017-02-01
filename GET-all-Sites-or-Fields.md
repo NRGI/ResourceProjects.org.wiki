@@ -62,7 +62,7 @@
 *Default Request*
 
 
-`curl -GET http://end-point-uri/sites/50/0`
+`curl -GET http://end-point-uri/sites/50/0/false`
 
 Response
 
