@@ -22,8 +22,6 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Company By ID | GET Company By ID]] `companydata/{id}`
 
-[[GET all Company Groups| GET all Company Groups]] `companyGroups/{limit}/{skip}`
-
 [[GET Company Group ID | GET Company Group ID]] `companyGroups/{id}`
 
 [[GET Company Group By ID | GET Company Group By ID]] `companyGroupData/{id}`
