@@ -16,14 +16,36 @@
 {
    filters: [
      {
-         currency_selector: 
+         currency_selector: [
              { 
-                 transfer_unit: Count
-             },
-         year_selector: 
-             {
-                 transfer_year: Count
+                 _id: String,
+                 name: String,
              }
+         ],
+         company_selector: [
+             {
+                 _id: String,
+                 name: String,
+             }
+         ],
+         country_selector: [
+             {
+                 _id: String,
+                 name: String,
+             }
+         ],
+         type_selector: [
+             {
+                 _id: String,
+                 name: String,
+             }
+         ],
+         year_selector: [
+             {
+                 _id: String,
+                 name: String,
+             }
+         ]
       }
   ]
 }
@@ -44,16 +66,40 @@ HTTP Status Code 200
 {
    filters: [
      {
-         currency_selector: 
+         currency_selector: [
              { 
-                 USD: 100,
-                 ...
+                 _id: "EUR",
+                 name: "EUR",
              },
-         year_selector: 
+             ...
+         ],
+         company_selector: [
              {
-                 2015: 10,
-                 ...
+                 _id: "585bbabe8bb3aa000f2122eb",
+                 name: "Kazmunaigas Exploration Production",
+             },
+             ...
+         ],
+         country_selector: [
+             {
+                 _id: "5808851f5e0ba42fc79bd597",
+                 name: "Lesotho",
              }
+         ],
+         type_selector: [
+             {
+                 _id: "Dividends",
+                 name: "Dividends",
+             },
+             ...
+         ],
+         year_selector: [
+             {
+                 _id: 2015,
+                 name: 2015,
+             },
+             ...
+         ]
       }
   ]
 }
