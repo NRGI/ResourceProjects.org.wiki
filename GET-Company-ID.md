@@ -14,41 +14,26 @@ It gives the data of company like company title, aliases, company groups, commod
 
 ```
 {
+  errorList: Array,
+  company: {
     _id: String,
     company_name: String,
+    company_website: {
+      string: String,
+      source: String,
+      timestamp: Date
+    },
     company_established_source: String,
-    company_website: 
-        {
-            source: String,
-            string: String,
-            _id: String, 
-            timestamp: Date 
-        },    
-    description: String,
-    open_corporates_id: String,
-    companies_house_id: String,
-    countries_of_operation:[ 
-        {
-            source: String,
-            country: String,
-            _id: String, 
-            timestamp: Date 
-        }    
+    countries_of_operation: Array,
+    country_of_incorporation: [
+       {
+           country: String,
+           source: String,
+           timestamp: Date
+       }
     ],
-    country_of_incorporation:[ 
-        {
-            source: String,
-            country: String,
-            _id: String, 
-            timestamp: Date 
-        }    
-    ],
-    company_aliases:[ 
-        {
-            _id: String, 
-            alias: String 
-        }    
-    ]
+    company_aliases: Array
+  }
 }
 ```
 
@@ -65,40 +50,23 @@ HTTP Status Code 200
 
 ```
 {
-    _id: "56fcd3d8be65cd01000bd79e",
-    company_name: "Anglogold Ashanti Ghana Limited",
-    company_established_source: "56fcd3d7be65cd01000bd794",
-    company_website: 
-        {
-            source: "56747e060e8cc07115200ee6",
-            string: "http://www.anglogoldashanti.com",
-            _id: "56f8c98288a7024614708fd8", 
-            timestamp: ""2016-03-31T07:29:38.779Z"" 
-        },    
-    description: "<p>yes</p><p>no</p>",
-    open_corporates_id: "1944-017354-06",
-    companies_house_id: "03323845",
-    countries_of_operation:[ 
-        {
-            source: "56747e060e8cc07115200ee5",
-            country: "56f8c98288a7024614708e98",
-            _id: "56f8c98288a70246147090cb", 
-            timestamp: "2016-03-28T06:04:49.711Z" 
-        }    
-    ],
-    country_of_incorporation:[ 
-        {
-            source: "56747e060e8cc07115200ee5",
-            country: "56a7e6c02302369318e16bb8",
-            _id: "56f8c98288a70246147090ca", 
-            timestamp: "2016-03-28T06:04:49.711Z" 
-        }    
-    ],
-    company_aliases:[ 
-        {
-            _id: "56a7d55eb04a1f2214b7b1dd, 
-            alias: "company" 
-        }    
-    ]
+  errorList: [],
+  company: {
+    _id: "585bb90a8bb3aa000f2116a5",
+    company_name: "Tianjin Energy Resources",
+    company_website: {
+      string: "http://www.tianjinenergy.com",
+      source: "585bb9088bb3aa000f21155b",
+      timestamp: "2016-12-22T11:17:39.000Z"
+    },
+    company_established_source: "585bb9088bb3aa000f21155b",
+    countries_of_operation: [],
+    country_of_incorporation: [{
+      country: "5808851f5e0ba42fc79bd5b7",
+      source: "585bb9088bb3aa000f21155b",
+      timestamp: "2016-12-22T11:17:39.000Z"
+    }],
+    company_aliases: []
+  }
 }
 ```
