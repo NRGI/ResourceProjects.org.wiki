@@ -51,7 +51,7 @@ To get the whole list, please set limit=0 and skip=50000 (Resource URI: 'transfe
 *Default Request*
 
 
-`curl -GET http://end-point-uri/transfers/50/0?transfer_unit=USD&transfer_year=2015`
+`curl -GET http://end-point-uri/transfers/500/0?transfer_unit=USD&transfer_year=2015`
 
 Response
 
@@ -76,14 +76,7 @@ HTTP Status Code 200
               _id: "ar-tier-w26tdv",
               name: "Tierra del Fuego",
               type: "project"
-          },
-          source: {
-              _id: "581c4b08cab60b000f20d101",
-              source_date: "2016-04-04T00:00:00.000Z",
-              source_name: "2015 Total mandatory disclosure",
-              source_type_id: "5810c99cafce1a000e1adf7d",
-              source_url: "https://www.sec.gov/Archives/edgar/data/879764/000119312516506029/d83747d20f.htm"
-          },          
+          },      
           transfer_type: "License fees, rental fees, entry fees, and other considerations for licenses and/or
                          concessions",
           
