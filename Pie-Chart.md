@@ -8,7 +8,8 @@ Getting pie chart limited by 2 filter parameters "transfer_unit" and "transfer_y
 
 ```
 {
-   data: [
+   errorList: Array,
+   transfers: [
        {
            children: [
                         {
@@ -42,8 +43,9 @@ Response
 HTTP Status Code 200
 
 ```
-{
-   data: [
+{  
+   errorList: [],
+   transfers: [
        {
            children: [
                         {
