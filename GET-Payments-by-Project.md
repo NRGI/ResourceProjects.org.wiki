@@ -6,7 +6,6 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'transfers/0
 `transfers/{limit}/{skip}?{filters}`
 
 **Resource Properties**
-http://resourceprojects.org/api/transfers/500/0?company=585bb7bf8bb3aa000f20a7c4&country=5808851f5e0ba42fc79bd551&transfer_type=Bonuses&transfer_unit=USD&transfer_year=2015
 |Parameter|Description   |
 |---|---|
 |limit|It limit the search. Default is 50. Eg. transfers/50/0|
