@@ -1,5 +1,5 @@
 Getting list of the sources limited by 2 parameters "limit" and "skip".
-To get the whole list, please set limit=0 and skip=0 (Resource URI: 'sources/0/0')
+To get the whole list, please set limit=0 and skip=50000 (Resource URI: 'sources/0/50000')
 
 **Resource URI**
 
@@ -17,19 +17,22 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'sources/0/0
 ```
 {
    count: Integer,
-   data: [
+   errorList:[],
+   sources: [
       {
           _id: String,
           source_name: String,
-          source_type_id: String,
+          source_type_id: {
+              _id: String,
+              source_type_authority: String,
+              source_type_display:  Boolean (true or false),
+              source_type_id: String,
+              source_type_name: String,
+          },
           source_url: String,
           source_archive_url: String,
-          source_notes: String,
-          create_date: Date,
-          create_author: Array,
           retrieve_date: Date,
-          source_date: Date,
-          projects: Integer
+          source_date: Date
      }
    ]
 }
@@ -49,19 +52,22 @@ HTTP Status Code 200
 ```
 {
    count: 74,
-   data: [
+   errorList: [],
+   sources: [
       {
           _id: "571654330ef3fc0100672a6e",
           source_name: "2015 Total mandatory disclosure",
-          source_type_id: "56e8736944442a3824141429",
+          source_type_id: {
+              _id: "585bb9088bb3aa000f211565",
+              source_type_authority: "non-authoritative",
+              source_type_display: false,
+              source_type_id: "wikipedia",
+              source_type_name: "Wikipedia",
+          },
           source_url: "https://www.sec.gov/Archives/edgar/data/879764/000119312516506029/d83747d20f.htm",
           source_archive_url: "",
-          source_notes: "",
-          create_date: "2016-04-19T15:52:19.494Z",
-          create_author: [ ],
           retrieve_date: "2016-04-10T00:00:00.000Z",
-          source_date: "2016-04-10T00:00:00.000Z",
-          projects: 0
+          source_date: "2016-04-10T00:00:00.000Z"
       },
       ...
    ]
