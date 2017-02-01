@@ -14,7 +14,7 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET all Projects | GET all Projects]] `projects/{limit}/{skip}`
 
-[[GET Project By ID | GET Project By ID]] `projects/{id}`
+[[GET Project By ID | GET Project By ID]] `projects/data/{id}`
 
 [[GET all Companies | GET all Companies]] `companies/{limit}/{skip}`
 
