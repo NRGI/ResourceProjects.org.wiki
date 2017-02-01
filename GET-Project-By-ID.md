@@ -17,7 +17,7 @@ It gives the data of project like project title, aliases, country, commodities a
     errorList: Array,
     project: {
         _id: String,
-        proj_id: String
+        proj_id: String,
         proj_name: String,
         proj_established_source:
             {
