@@ -1,14 +1,23 @@
 Getting sunburst chart on payments by project data.
 
+
 **Resource URI**
 
-`transfers_by_gov`
+`transfers?{filters}`
+
+**Resource Properties**
+
+|Parameter|Description   |
+|---|---|
+|filters|Filter by  company(_id), transfer_type, transfer_unit, transfer_year. Eg. transfers/50/0?company=585bbabf8bb3aa000f21230b&transfer_type=Tax&transfer_unit=USD&transfer_year=2015|
+
 
 **Response Attribute**
 
 ```
 {
-   data: [
+   errorList: Array,
+   sunburstNew: [
        {
            children: [
                         {
@@ -24,10 +33,30 @@ Getting sunburst chart on payments by project data.
    ],
    filters: [
        {
-           company_selector: Object,
-           currency_selector: Object,
-           type_selector: Object,
-           year_selector: Object
+           company_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ],
+           currency_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ],
+           type_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ],
+           year_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ]
        }
    ],
    total: [
@@ -38,7 +67,6 @@ Getting sunburst chart on payments by project data.
    ],
    transfers: [
        {
-           _id: String,
            company: {
                _id: String,
                company_name: String
@@ -48,23 +76,14 @@ Getting sunburst chart on payments by project data.
                name: String
            },
            project_site: {
+               _id: String,
                name: String,
                type: String
            },
-           source: {
-                _id: String,
-                source_date: Date,
-                source_name: String,
-                source_type_id: String,
-                source_url: String
-           },
            transfer_type: String,
            transfer_unit: String,
-           transfer_level: String,
-           transfer_gov_entity: String,
            transfer_value: Integer,
-           transfer_year: Integer,
-           values: Integer
+           transfer_year: Integer
        }
    ]
 }
@@ -75,7 +94,7 @@ Getting sunburst chart on payments by project data.
 *Default Request*
 
 
-`curl -GET http://end-point-uri/transfers_by_gov`
+`curl -GET http://end-point-uri/transfers/50/0?transfer_unit=USD&transfer_year=2015`
 
 Response
 
@@ -83,7 +102,8 @@ HTTP Status Code 200
 
 ```
 {
-   data: [
+   errorList: [], 
+   sunburstNew: [
        {
            children: [
                         {
@@ -105,72 +125,34 @@ HTTP Status Code 200
    ],
    filters: [
        {
-           company_selector: {
-               580df23a8c2de3b25f97e91e: [
+           company_selector: [
                    {  
                        _id: "580df23b8c2de3b25f97ea49",
-                       company:{
-                           _id: "580df23a8c2de3b25f97e91e",
-                           company_aliases: [],
-                           company_established_source: "580df2398c2de3b25f97e91b",
-                           company_name: "Statoil Petroleum AS",
-                           company_website: {
-                               source: "580df2398c2de3b25f97e91b",
-                               string: "http://www.statoil.com/",
-                               timestamp: "2016-10-24T11:35:53.000Z"
-                           },
-                           countries_of_operation: [],
-                           country_of_incorporation: [
-                               {
-                                   country: "580def92ca9ab2a23e01d5aa",
-                                   source: "580df2398c2de3b25f97e91b",
-                                   timestamp: "2016-10-24T11:35:53.000Z"
-                               },
-                               ...
-                           ],
-                           open_corporates_id: "no/990888213" 
-                       },
-                       country: {
-                           _id: "580def92ca9ab2a23e01d5aa",
-                           country_aliases: [],
-                           iso2: "NO",
-                           name: "Norway",
-                       },
-                       source: "580df2398c2de3b25f97e91b",
-                       transfer_accounting_basis: "cash", 
-                       transfer_audit_type:"company_payment",
-                       transfer_type: "Taxes levied on the income, production or profits of companies",
-                       transfer_unit: "NOK",
-                       transfer_value: 88634800000,
-                       transfer_year: 2014     
+                       name: "Statoil Petroleum AS"
                    },
                    ...
-               ],
-               ...
-           },
-           currency_selector: {
-               NOK: 190,
-               USD: 549,
-               xBBL: 34,
-               xBOE: 1,
-               xGJNG: 2
-           },
-           type_selector: {
-               License fees, rental fees, entry fees, and other considerations for licenses and/or concessions: 119,
-               Other: 57,
-               Payments for infrastructure improvements: 19,
-               Production entitlements (can be measured both in volumes ie. barrels and in value): 61,
-               Royalties: 46,
-               Signature, discovery and production bonuses: 11,
-               Taxes levied on the income, production or profits of companies: 105
-           },
-           year_selector: {
-               2009: 57,
-               2010: 260,
-               2011: 38,
-               2014: 232,
-               2015: 186
-           } 
+           ],
+           currency_selector: [
+                   {  
+                       _id: "xBBL",
+                       name: "xBBL"
+                   },
+                   ...
+           ],
+           type_selector: [
+                   {  
+                       _id: "Dividends",
+                       name: "Dividends"
+                   },
+                   ...
+           ],
+           year_selector: [
+                   {  
+                       _id: "2015",
+                       name: "2015"
+                   },
+                   ...
+           ],
       }
    ],
    total: [
@@ -182,7 +164,6 @@ HTTP Status Code 200
    ],
    transfers: [
        {
-           _id: "580df23a8c2de3b25f97e9c7",
            company: {
                _id: "580df23a8c2de3b25f97e98d",
                company_name: "Halmahera Ii AS"
@@ -192,25 +173,15 @@ HTTP Status Code 200
                name: "Indonesia"
            },
            project_site: {
+               _id: "ci-soci-xwwvo5",
                name: "Corporate",
                type: "project"
-           },
-           source: {
-                _id: "580df2398c2de3b25f97e91b",
-                source_date: "2015-01-01T00:00:00.000Z",
-                source_name: "StatOil 2014 Report",
-                source_type_id: "56e8733334442a3824141429",
-                source_url: "http://www.statoil.com/no/InvestorCentre/AnnualReport/AnnualReport2014/Documents
-                            /DownloadCentreFiles/01_KeyDownloads/2014%20Payments%20to%20governments.pdf"
            },
            transfer_type: "License fees, rental fees, entry fees, and other considerations for licenses and/or 
                           concessions",
            transfer_unit: "NOK",
-           transfer_level: "country",
-           transfer_gov_entity: "Production",
            transfer_value: 1900000,
-           transfer_year: 2014,
-           values: 6600000
+           transfer_year: 2014
        }
    ]
 }
