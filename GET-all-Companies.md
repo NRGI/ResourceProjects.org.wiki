@@ -50,8 +50,9 @@ HTTP Status Code 200
 
 ```
 {
-    count: 1037,
-    data: [
+    company_count: 1037, 
+    errorList: [],
+    companies: [
         {
             _id: "56fcd522641ff90100863140",
             company_name: "Bendon Internationa Ltd",
