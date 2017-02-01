@@ -18,14 +18,6 @@ It gives the data of company like company groups and commodities.
     {
       type: String,
       message: String
-    },
-    {
-      type: String,
-      message: String
-    },
-    {
-      type: String,
-      message: String
     }
   ],
   company_commodity: Array,
@@ -101,24 +93,6 @@ It gives the data of company like company groups and commodities.
         name: String,
         type: String
       }
-    },
-    {
-      _id: String,
-      transfer_year: Integer,
-      transfer_type: String,
-      transfer_level: String,
-      transfer_label: String,
-      transfer_unit: String,
-      transfer_value: Integer,
-      country: {
-        iso2: String,
-        name: String
-      },
-      company: {
-        _id: String,
-        company_name: String
-      },
-      proj_site: Array
     }
   ],
   production: Array,
