@@ -1,5 +1,5 @@
 Getting list of the commodities limited by 2 parameters "limit" and "skip".
-To get the whole list, please set limit=0 and skip=0 (Resource URI: 'commodities/0/0')
+To get the whole list, please set limit=0 and skip=50000 (Resource URI: 'commodities/0/50000')
 
 **Resource URI**
 
@@ -17,18 +17,14 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'commodities
 ```
 {
    count: Integer,
-   data: [
+   errrorList: Array,
+   commodities: [
      {
          _id: String,
          commodity_name: String,
          commodity_type: String,
          commodity_id: String,
-         commodity_aliases: Array,
-         concessions: Integer,
-         contracts: Integer,
-         projects: Integer,
-         sites: Integer,
-         fields: Integer
+         projects: Integer
      }
   ]
 }
@@ -48,18 +44,14 @@ HTTP Status Code 200
 ```
 {
    count: 50,
-   data: [
+   errorList: [],
+   commodities: [
      {
          _id: "56fcd1e3be65cd01000bd276",
          commodity_name: 3PGM+Au",
          commodity_type: "mining",
          commodity_id: "3pgm+au",
-         commodity_aliases: [ ],
-         concessions: 0,
-         contracts: 0,
-         projects: 0,
-         sites: 0,
-         fields: 0
+         projects: 0
     },
     ...
   ]
