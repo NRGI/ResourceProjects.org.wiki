@@ -2,13 +2,18 @@ Getting tree map on payments by company.
 
 **Resource URI**
 
-`treemap`
+`treemap?{filters}`
 
-**Response Attribute**
+**Resource Properties**
+
+|Parameter|Description   |
+|---|---|
+|filters|Filter by transfer_unit, transfer_year. Eg. treemap?transfer_unit=USD&transfer_year=2015|
 
 ```
 {
-   data: [
+   errorList: Array,
+   sunburstNew: [
        {
            children: [
                         {
@@ -26,12 +31,23 @@ Getting tree map on payments by company.
    ],
    filters: [
        {
-           currency_selector: Object,
-           year_selector: Object
+           currency_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ],
+           year_selector: [
+               { 
+                   _id: String,
+                   name: String 
+               }
+           ]
        }
    ],
    total: [
        {
+           _id: String,
            currency: String,
            total_value: String
        }
@@ -44,7 +60,7 @@ Getting tree map on payments by company.
 *Default Request*
 
 
-`curl -GET http://end-point-uri/treemap`
+`curl -GET http://end-point-uri/treemap?transfer_unit=USD&transfer_year=2015`
 
 Response
 
@@ -52,7 +68,8 @@ HTTP Status Code 200
 
 ```
 {
-   data: [
+   errorList: Array,
+   sunburstNew: [
        {
            children: [
                         {
@@ -88,20 +105,20 @@ HTTP Status Code 200
    ],
    filters: [
        {
-           currency_selector: {
-               NOK: 190,
-               USD: 549,
-               xBBL: 34,
-               xBOE: 1,
-               xGJNG: 2
-           },
-           year_selector: {
-               2009: 57,
-               2010: 260,
-               2011: 38,
-               2014: 232,
-               2015: 186
-           } 
+           currency_selector: [
+                   {  
+                       _id: "xBBL",
+                       name: "xBBL"
+                   },
+                   ...
+           ],
+           year_selector: [
+                   {  
+                       _id: "2015",
+                       name: "2015"
+                   },
+                   ...
+           ],
       }
    ],
    total: [
