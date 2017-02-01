@@ -17,7 +17,7 @@ To get the whole list, please set limit=0 and skip=50000 (Resource URI: 'sources
 ```
 {
    count: Integer,
-   errorList:[],
+   errorList: Array,
    sources: [
       {
           _id: String,
