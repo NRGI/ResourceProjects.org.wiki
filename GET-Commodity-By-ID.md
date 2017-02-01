@@ -13,7 +13,7 @@ It gives the data of commodity like title, aliases and so on.
 **Response Attribute**
 
 ```
-{
+commodity: {
     _id: String,
     commodity_name: String,
     commodity_type: String,
@@ -34,7 +34,7 @@ Response
 HTTP Status Code 200
 
 ```
-{
+commodity: {
     _id: "56fcd1e3be65cd01000bd2da",
     commodity_name: "Oil",
     commodity_type: "oil_and_gas",
