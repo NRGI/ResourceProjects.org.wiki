@@ -1,8 +1,7 @@
-It gives the data of site or field like title, country, commodities and so on.
 
 **Resource URI**
 
-`/sites/{id}`
+`/sites/data/{id}`
 
 **Resource Properties**
 
