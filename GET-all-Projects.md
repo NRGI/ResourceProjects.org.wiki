@@ -77,6 +77,21 @@ To get the whole list, please set limit=0 and skip=0 (Resource URI: 'projects/0/
                c:  Boolean (true or false)
             },
           company_count: Integer,
+          companies: [
+           {
+               _id: String,
+               company_aliases:Array,          
+               company_established_source: String,
+               company_name: String,     
+               countries_of_operation: Array,
+               country_of_incorporation:
+                  { 
+                     country: String,
+                     timestamp: Date                  
+                  },
+               open_corporates_id: String
+            }          
+         ],
           contract_count: Integer,
           site_count: Integer,
           field_count: Integer,
