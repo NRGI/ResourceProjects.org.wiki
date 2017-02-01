@@ -99,29 +99,13 @@ HTTP Status Code 200
          proj_name: "Adargas",
          proj_established_source: 
             {
-               _id: "56747e060e8cc07115200ee6",
-               source_name: "source 3",
-               source_type: "source id 3",
-               source_type_id: 
-                  {
-                     _id: "56e8736944442a3824141429",
-                     source_type_name: "UK Mandatory payment disclosure",
-                     source_type_id: "ukdis",
-                     source_type_authority: "disclosure",
-                     source_type_examples: "Mandatory company disclosure 
-                      (eg. http://www.detnor.no/wp-content/uploads/2015/03/DETNOR-Annual-Report-2014.pdf?d5b1f2 )",
-                     source_type_url_type: "Direct link to data in PDF report",
-                     source_type_display: true
-                   },
-               source_url: "google.com",
-               source_archive_url: "sheets.google.com",
-               source_notes:"notes notes notes notes notes notes 
-                               notes notes notes notes notes notes 
-                               notes notes",      
-               create_date: "2016-05-12T07:39:08.723Z",
-               create_author: [ "569976c21dad48f614cc8126" ],
-               retrieve_date: "2016-05-12T07:39:08.723Z",
-               source_date: "2016-05-12T07:39:08.723Z" 
+                 _id: "56e8736944442a3824141429",
+                 source_type_name: "UK Mandatory payment disclosure",
+                 source_type_id: "ukdis",
+                 source_type_authority: "disclosure",
+                 source_type_examples: "Mandatory company disclosure (eg. http://www.detnor.no/wp-content/uploads/2015/03/DETNOR-Annual-Report-2014.pdf?d5b1f2 )",
+                 source_type_url_type: "Direct link to data in PDF report",
+                 source_type_display: true
             },
          proj_status: 
             {
@@ -133,19 +117,13 @@ HTTP Status Code 200
          proj_commodity: [ ],
          proj_country: [
            {
-               source: "56747e060e8cc07115200ee6",
-               country: 
-                  { 
-                     iso2: "MX",
-                     name: "Mexico",
-                     _id: "56f8c98288a7024614708f34",
-                  },
-               _id: "56f8c98288a70246147090e8",
-               timestamp: "2016-03-28T06:04:49.711Z"
+                 iso2: "MX",
+                 name: "Mexico",
+                 _id: "56f8c98288a7024614708f34",
+                 country_aliases: []
             },
          ],
-         proj_aliases: [ ],
-         transfers_query: [
+         queries: [
             "570f7b1f935d3b3dd5dbe701"
          ],
          source_type: 
@@ -153,14 +131,25 @@ HTTP Status Code 200
                p:  true,
                c:  false
             },
-          company_count: 1,
-          contract_count: 0,
-          site_count: 0,
-          field_count: 0,
-          concession_count: 0,
-          transfer_count: 0,
-          production_count: 0,
-          verified: "payment",
+         company_count: 1,
+         companies: [
+           {
+               _id: "5808851f5e0ba42fc79bd560",
+               company_aliases:[],          
+               company_established_source: "585bb82d8bb3aa000f20b774",
+               company_name: "Suncor Energy UK Limited",     
+               countries_of_operation: [],
+               country_of_incorporation:
+                  { 
+                     country: "5808851f5e0ba42fc79bd560",
+                     timestamp: "2016-12-22T11:17:38.706Z"                  
+                  },
+               open_corporates_id: "gb/00972618"
+            }          
+         ],
+         transfer_count: 0,
+         production_count: 0,
+         verified: "payment",
      },
      ...
   ]
