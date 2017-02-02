@@ -75,7 +75,7 @@
       }
     }
   ],
-  errorList: []
+  errorList: Array
 }
 ```
 
