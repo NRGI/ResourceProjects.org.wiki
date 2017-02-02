@@ -12,6 +12,8 @@ API Endpoint: http://resourceprojects.org/api/
 
 [[GET Concession By ID | GET Concession By ID]] `concessions/{id}`
 
+[[GET Concession data By ID | GET Concession data By ID]] `concession/data/{id}`
+
 [[GET all Projects | GET all Projects]] `projects/{limit}/{skip}`
 
 [[GET Project By ID | GET Project By ID]] `projects/{id}`
