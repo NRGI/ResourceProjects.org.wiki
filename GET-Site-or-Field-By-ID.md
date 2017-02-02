@@ -14,97 +14,96 @@ It gives the data of site or field like title, country, commodities and so on.
 
 ```
 {
-    _id: String,
-    site_name: String,
-    site_established_source: String,
-    description: String,
-    site_status: 
+  concessions: [
+    {
+      _id: String,
+      concession_established_source: String,
+      concession_name: String,
+      concession_country: [
         {
-            source: String,
-            _id: String, 
-            timestamp: Date,
-            string: String
-        },    
-    site_company_share: Array,
-    site_operated_by: Array,
-    site_commodity:[ 
+          source: String,
+          country: String,
+          timestamp: Date
+        },
         {
-            _id: String,
-            commodity_name: String,
-            commodity_type: String, 
-            commodity_id: Date 
-        }    
-    ],
-    site_coordinates:[ 
-        {
-            source: String,
-            loc: Array,
-            _id: String, 
-            timestamp: Date 
-        }    
-    ],
-    site_country:[ 
-        {
-            source: String, 
-            country: 
-                {
-                    iso2: String,
-                    name: String,
-                    _id: String
-                },
-           _id: String,
-           timestamp: Date 
-       }    
-    ],
-    site_address:[ 
-        {
-            source: String, 
-            string: String,
-           _id: String,
-           timestamp: Date 
-       }    
-    ],
-    site_aliases:[ 
-        {
-           _id: String,
-           alias: String 
-       }    
-    ],
-    field: Boolean (true or false),
-    concessions:[ 
-        {
-           _id: String,
-           concession_name: String 
-       }    
-    ],
-    contracts:[ 
-        {
-           _id: String,
-           contract_id: String 
-       }    
-    ],
-    projects:[ 
-        {
-           _id: String,
-           proj_id: String,
-           proj_name: String 
-       }    
-    ],
-    coordinates:[ 
-        {
-            lat: Number,
-            lng: Number,
-            message: String,
-            timestamp: Date,
-            type: String,
-            id: String
-        }  
-    ],
-    source_type: 
-        {
-            p: Boolean (true or false),
-            c: Boolean (true or false)
+          source: String,
+          country: String,
+          timestamp: Date
         }
+      ]
+    }
+  ],
+  contracts: [
+    {
+      _id: String,
+      contract_title: String,
+      contract_id: String
+    }
+  ],
+  errorList: Array,
+  site: {
+    _id: String,
+    field: Boolean (true or false),
+    site_established_source: String,
+    site_name: String,
+    site_company_share: String,
+    site_status: String,
+    site_coordinates: {
+      _id: String,
+      lat: Float,
+      lng: Float,
+      message: String,
+      timestamp: Date,
+      type: String
+    },
+    site_country: [
+      {
+        _id: String,
+        iso2: String,
+        name: String,
+        country_aliases: Array
+      }
+    ],
+    site_commodity: Array
+  },
+  projects: [
+    {
+      _id: String,
+      proj_established_source: String",
+      proj_name: String,
+      proj_id: String,
+      proj_country: [
+        {
+          country: String,
+          source: String,
+          timestamp: Date
+        }
+      ],
+      proj_status: [
+        {
+          source: String,
+          _id: String,
+          timestamp: Date,
+          string: String
+        }
+      ],
+      proj_aliases: Array,
+      proj_commodity: {
+        source: String,
+        commodity: String,
+        timestamp: Date
+      }
+    }
+  ],
+  site_commodity: [
+    {
+      _id: String,
+      commodity_name: String,
+      commodity_type: String,
+      commodity_id: String,
+      commodity_aliases: Array
+    }
+  ]
 }
 ```
 
@@ -121,85 +120,95 @@ HTTP Status Code 200
 
 ```
 {
-    _id: "56fcd3d9be65cd01000bd886",
-    site_name: "Nsuta",
-    site_established_source: "56fcd3d8be65cd01000bd79c",
-    description: String,
-    site_status: 
+  concessions: [
+    {
+      _id: "585bb9e78bb3aa000f2121c1",
+      concession_established_source: "585bb9e68bb3aa000f2120fd",
+      concession_name: "Las Bambas",
+      concession_country: [
         {
-            source: "56fcd3d8be65cd01000bd79c",
-            _id: "56fcd3d9be65cd01000bd887", 
-            timestamp: "2015-01-01T00:00:00.000Z",
-            string: "production"
-        },    
-    site_company_share: [ ],
-    site_operated_by: [ ],
-    site_commodity:[ 
-        {
-            _id: "56fcd1e3be65cd01000bd249",
-            commodity_name: "Manganese",
-            commodity_type: "mining", 
-            commodity_id: "manganese" 
+          source: "585bb9e68bb3aa000f2120f7",
+          country: "5808851f5e0ba42fc79bd5c1",
+          timestamp: "2016-12-22T11:17:39.000Z"
         },
-        ...    
-    ],
-    site_coordinates:[ 
         {
-            source: "56fcd3d8be65cd01000bd79c",
-            loc: [
-                5.273368,
-                -1.98213
-            ],
-            _id: "56fcd3d9be65cd01000bd889", 
-            timestamp: "2016-03-31T07:29:38.779Z" 
-        }    
-    ],
-    site_country:[ 
-        {
-            source: "56fcd3d8be65cd01000bd79c", 
-            country: 
-                {
-                    iso2: "GH",
-                    name: "Ghana",
-                    _id: "56fcd1e4be65cd01000bd32e"
-                },
-           _id: "56fcd3d9be65cd01000bd88b",
-           timestamp: "2016-03-31T07:29:38.779Z" 
-       }    
-    ],
-    site_address:[ 
-        {
-            source: "56fcd3d8be65cd01000bd79c", 
-            string: "Nsuta",
-           _id: "56fcd3d9be65cd01000bd88a",
-           timestamp: "2016-03-31T07:29:38.779Z" 
-       }    
-    ],
-    site_aliases:[ ],
-    field: false,
-    concessions:[ ],
-    contracts:[ ],
-    projects:[ 
-        {
-           _id: "56fcd3d9be65cd01000bd882",
-           proj_id: "gh-nsut-ezd3pp",
-           proj_name: "Nsuta mIne" 
-       }    
-    ],
-    coordinates:[ 
-        {
-            lat: 5.273368,
-            lng: -1.98213,
-            message: "Nsuta",
-            timestamp: "2016-03-31T07:29:38.779Z",
-            type: "site",
-            id: "56fcd3d9be65cd01000bd886"
-        }  
-    ],
-    source_type: 
-        {
-            p: false,
-            c: true
+          source: "585bb9e68bb3aa000f2120fd",
+          country: "5808851f5e0ba42fc79bd5c1",
+          timestamp: "2016-12-22T11:17:39.000Z"
         }
+      ]
+    }
+  ],
+  contracts: [
+    {
+      _id: "585bb9e78bb3aa000f2121c3",
+      contract_title: "Xtrata-Tintaya",
+      contract_id: "Xtrata-Tintaya"
+    }
+  ],
+  errorList: [],
+  site: {
+    _id: "585bb9e78bb3aa000f2121c5",
+    field: false,
+    site_established_source: "585bb9e68bb3aa000f2120fd",
+    site_name: "Espinar",
+    site_company_share: null,
+    site_status: null,
+    site_coordinates: {
+      _id: "585bb9e78bb3aa000f2121c5",
+      lat: -14.96387164,
+      lng: -71.38617712,
+      message: "Espinar",
+      timestamp: "2016-12-22T11:17:39.000Z",
+      type: "site"
+    },
+    site_country: [
+      {
+        _id: "5808851f5e0ba42fc79bd5c1",
+        iso2: "PE",
+        name: "Peru",
+        country_aliases: []
+      }
+    ],
+    site_commodity: []
+  },
+  projects: [
+    {
+      _id: "585bb9e78bb3aa000f212173",
+      proj_established_source: "585bb9e68bb3aa000f2120f3",
+      proj_name: "Las Bambas",
+      proj_id: "pe-las -5k6jsk",
+      proj_country: [
+        {
+          country: "5808851f5e0ba42fc79bd5c1",
+          source: "585bb9e68bb3aa000f2120f3",
+          timestamp: "2016-12-22T11:17:39.000Z"
+        }
+      ],
+      proj_status: [
+        {
+          source: "585bb9e68bb3aa000f2120f3",
+          _id: "585bb9e78bb3aa000f212174",
+          timestamp: "2014-01-01T00:00:00.000Z",
+          string: "development"
+        }
+      ],
+      proj_aliases: [],
+      proj_commodity: {
+        source: "585bb9e68bb3aa000f2120f3",
+        commodity: "5808851f5e0ba42fc79bd46b",
+        timestamp: "2016-12-22T11:17:39.000Z"
+      }
+    }
+  ],
+  site_commodity: [
+    {
+      _id: "5808851f5e0ba42fc79bd46b",
+      commodity_name: "Copper",
+      commodity_type: "mining",
+      commodity_id: "copper",
+      commodity_aliases: []
+    }
+  ]
 }
 ```
