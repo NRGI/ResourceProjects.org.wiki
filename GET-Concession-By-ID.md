@@ -14,62 +14,60 @@ It gives the data of concession like concession title, aliases, country, commodi
 
 ```
 {
+  concession: {
     _id: String,
     concession_name: String,
     concession_established_source: String,
-    concession_commodity: [
-        {
-            _id: String,
-            commodity_name: String,
-            commodity_type: String,
-            commodity_id: String
-        }
+    concession_company_share: [
+      {
+        number: Float,
+        _id: String,
+        iso2: String
+      }
     ],
-    concession_operated_by: Array,
     concession_country: [
-        {
-            source: String,
-            country: 
-                { 
-                    iso2: String,
-                    name: String,
-                    _id: String,
-                    country_aliases: Array
-                },
-            _id: String,
-            timestamp: Date   
-        }
+      {
+        _id: String,
+        iso2: String,
+        name: String
+      }
+    ],
+    concession_aliases: Array,
+    description: String,
+    concession_status: Array,
+    concession_commodity: [
+      {
+        _id: String,
+        commodity_name: String,
+        commodity_type: String,
+        commodity_id: String,
+        commodity_aliases: Array
+      }
+    ],
+    oo_url_api: String,
+    oo_url_wiki: String,
+    oo_details: String,
+    proj_coordinates: [
+      {
+        _id: String,
+        lat: Float,
+        lng: Float,
+        message: String,
+        timestamp: String,
+        type: String
+      }
     ],
     contracts: [
-        {
-            _id: String,
-            contract_id: String
-        }
-    ],
-    source_type: 
-        {
-            p: Boolean (true or false),
-            c: Boolean (true or false)
-        },
-    polygon: [
-        coordinate: [
-            {
-                lat: Number,
-                lng: Number,
-            }
-        ]
-    ],
-    proj_coordinates: [
-        {
-            lat: Number,
-            lng: Number,
-            message: String,
-            timestamp: Date,
-            type: String,
-            id: String
-        }
+      {
+        _id: String,
+        contract_title: String
+      }
     ]
-}   
+  },
+  errorList: Array
+}
+
+  
 ```
 
 **HTTP GET**
@@ -85,64 +83,57 @@ HTTP Status Code 200
 
 ```
 {
-    _id: "56fcd3bcbe65cd01000bd563",
-    concession_name: "Block 0 A",
-    concession_established_source: "56fcd3b9be65cd01000bd3ea",
-    concession_commodity: [
-        {
-            _id: "56f8c98288a702461470903c",
-            commodity_name: "Ferrochrome",
-            commodity_type: "mining",
-            commodity_id: "ferrochrome"
-        },
-        ...
+  concession: {
+    _id: "585bb9118bb3aa000f2118ea",
+    concession_name: "OPL-321",
+    concession_established_source: "585bb9088bb3aa000f211567",
+    concession_company_share: [
+      {
+        number: 0.1,
+        _id: "585bb9098bb3aa000f2115d8",
+        iso2: "Equator Exploration"
+      }
     ],
-    concession_operated_by: [ ],
     concession_country: [
-        {
-            source: "56747e060e8cc07115200ee6",
-            country: 
-                { 
-                    iso2: "AD",
-                    name: "Andorra",
-                    _id: "56f8c98288a7024614708e98",
-                    country_aliases: [ ]
-                },
-            _id: "56f8c98288a7024614708fda",
-            timestamp: "2016-03-28T06:04:49.711Z"   
-        }
+      {
+        _id: "5808851f5e0ba42fc79bd5b7",
+        iso2: "NG",
+        name: "Nigeria"
+      }
+    ],
+    concession_aliases: [],
+    description: null,
+    concession_status: [],
+    concession_commodity: [
+      {
+        _id: "5808851f5e0ba42fc79bd511",
+        commodity_name: "Oil",
+        commodity_type: "oil_and_gas",
+        commodity_id: "oil",
+        commodity_aliases: []
+      }
+    ],
+    oo_url_api: null,
+    oo_url_wiki: null,
+    oo_details: null,
+    proj_coordinates: [
+      {
+        _id: "585bb9118bb3aa000f2118da",
+        lat: 3.557062,
+        lng: 7.456029,
+        message: "Usan",
+        timestamp: "2016-12-22T11:17:39.000Z",
+        type: "field"
+      }
     ],
     contracts: [
-        {
-            _id: "56a2eb4345d114c30439ec22",
-            contract_id: "ocds-591adf-PH9670211788RC"
-        },
-        ...
-    ],
-    source_type: 
-        {
-            p: true,
-            c: false
-        },
-    polygon: [
-        coordinate: [
-            {
-                lat: 11.748649323579226,
-                lng: -17.210253839242714
-            },
-            ...
-        ]
-    ],
-    proj_coordinates: [
-        {
-            lat: 79.22885591,
-            lng: -44.84381911,
-            message: "Agnes",
-            timestamp: "2016-03-28T06:04:49.711Z",
-            type: "project",
-            id: "ad-agne-11geq3"
-        },
-        ...
+      {
+        _id: "585bb9118bb3aa000f2118e9",
+        contract_title: "NG_gen_contract_14"
+      }
     ]
-}   
+  },
+  errorList: []
+}
+  
 ```
