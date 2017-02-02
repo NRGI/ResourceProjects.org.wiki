@@ -13,6 +13,8 @@
 
 ```
 {
+    errorList: Array,
+    queries: Array,
     sources: [
         {
             _id: String,
@@ -53,6 +55,8 @@ HTTP Status Code 200
 
 ```
 {
+    errorList: [],
+    queries: [],
     sources: [
         {
             _id: "57100211bd08c40100ac0489",
