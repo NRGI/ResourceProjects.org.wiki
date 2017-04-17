@@ -23,7 +23,7 @@ At the project level, the user can see which company operates the project, where
 
 The template allows for the input of extremely detailed data, which is often not available. Due to those restrictions, the ResourceProjects team has defined a **basic level** of data required for submission to ResourceProjects.org, which may be supplemented by **advanced level **data.
 
-**Basic level**
+**Basic level**  
 Building on the corporate payments to governments reports from above, the minimum data needed to upload a project to ResourceProjects.org is a project, a company responsible for the project, and the country in which the project is located.
 
 
@@ -37,6 +37,9 @@ The template is available [here](https://docs.google.com/spreadsheets/d/1fwKl9SS
 
 **Uploading basic level data**  
 
+|     lon|      lat|
+|-------:|--------:|
+| 2.25929| 48.90055|
 
 
 
