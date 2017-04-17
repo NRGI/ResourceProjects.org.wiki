@@ -11,25 +11,29 @@ Establishing project-level _payment_data as the minimum standard for inclusion o
 ## Data standards  
 Project-level payment data in corporate payments to governments reports follow the same guidelines, resulting in very similar data being available regardless of the filing jurisdiction. These payments are recorded in two distinct manners: by project and by receiving government agency. Project-level payments are identified by country and a unique project name. Payments are then recorded by payment type (taxes, royalties, etc.). Payments are also recorded by country level according to which government agency they are paid, be it a national level entity or regional jurisdictions.
 
-For data users, the most important levels to have data available at are the country level, the company level and the project level. Payments to governments reports contain a lot of data at these various levels.
+To maximize the utility of the data, it is interconnected via three key strata: country level, company level and project level.
 
-At the country level, a user would be interested in 
+At the country level, the user can view all companies making payments to the country and all the projects available in the country, as well as payments at both levels.
 
-At the company level,
+At the company level, the user can view all the countries to which the company makes payments and all the projects the company operates by country, along with payment amounts.
 
-At the project level,
+At the project level, the user can see which company operates the project, where it is located and what payments are made on its behalf.
 
+## Data levels
+
+The template allows for the input of extremely detailed data, which is often not available. Due to those restrictions, the ResourceProjects team has defined a **basic level** of data required for submission to ResourceProjects.org, which may be supplemented by **advanced level **data.
+
+**Basic level**
+Building on the corporate payments to governments reports from above, the minimum data needed to upload a project to ResourceProjects.org is a project, a company responsible for the project, and the country in which the project is located.
+
+
+
+**Advanced level**  
+Once the basic level data requirements are fulfilled, it is possible that other project-level data can be obtained. Some examples include commodity data; production amount data; geographic data (either the geocoded location of a project or concession boundaries in a geospatial polygon data format); contracts or other corporate filings; and reserve levels.
 
 ## Data upload template
 
 The template is available [here](https://docs.google.com/spreadsheets/d/1fwKl9SSAaPwSGqk4aM30MKbl76s_3XL1Y4riOiESZZQ/edit?usp=sharing).
-
-
-
-
-
-
-
 
 
 
